@@ -46,7 +46,7 @@ const en: UIStrings = {
   photos: 'Photos',
   references: 'References & links',
   tripIndex: 'Trip index',
-  footerBlog: 'z4go — Osaka / Kansai trip plan',
+  footerBlog: 'z4go — trip plans',
 };
 
 const th: UIStrings = {
@@ -69,7 +69,7 @@ const th: UIStrings = {
   photos: 'รูปภาพ',
   references: 'ลิงก์อ้างอิง',
   tripIndex: 'หน้าทริป',
-  footerBlog: 'z4go — แผนเที่ยวโอซากะ / คันไซ',
+  footerBlog: 'z4go — แผนเที่ยว',
 };
 
 export const strings: Record<Lang, UIStrings> = { en, th };
