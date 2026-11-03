@@ -210,7 +210,7 @@ tags: [osaka2026, kyoto, arashiyama, jojakkoji, tenryuji, teamlab, osaka, dotonb
 
 โรงแรมญี่ปุ่นส่วนใหญ่ **checkout ภายใน 10:00 หรือ 11:00 sharp** — late fee ¥1,000–3,000
 แผนเลยให้เช็คเอาต์ **ตอนเช้าก่อนออกไปอาราชิยามะ** แล้ว **ฝากกระเป๋าที่ front desk**
-(บริการฟรีทุกโรงแรม) · ตอน 13:00 กลับมาเอาของได้เลย ไม่ต้องลุ้นเวลา
+(บริการฟรีทุกโรงแรม) · ตอน 16:30 หลัง teamLab กลับมาเอาของได้เลย ไม่ต้องลุ้นเวลา
 
 <div class="callout">
   <strong>💬 พูดอังกฤษกับ front desk — luggage storage</strong>
@@ -224,7 +224,7 @@ tags: [osaka2026, kyoto, arashiyama, jojakkoji, tenryuji, teamlab, osaka, dotonb
 
   <p><strong>2. ถ้า OK — บอกเวลากลับมาเอา:</strong></p>
   <blockquote>
-    "Great, thank you! I'll come back to pick it up around <strong>1 PM (one PM)</strong>."<br/>
+    "Great, thank you! I'll come back to pick it up around <strong>4:30 PM (four-thirty)</strong>."<br/>
     "Until what time can I pick it up?" (เผื่อกลับช้า)
   </blockquote>
 
@@ -239,7 +239,7 @@ tags: [osaka2026, kyoto, arashiyama, jojakkoji, tenryuji, teamlab, osaka, dotonb
   <p><strong>🇯🇵 Backup ภาษาญี่ปุ่น (ถ้าพนักงานไม่เข้าใจ):</strong></p>
   <blockquote>
     <strong>ถามก่อน:</strong> "Nimotsu, azukatte moraemasu ka?" (荷物、預かってもらえますか？) = ฝากของได้ไหม<br/>
-    <strong>ถ้า OK:</strong> "Gogo ichi-ji ni torini kimasu." (午後1時に取りに来ます) = บ่ายโมงมาเอา<br/>
+    <strong>ถ้า OK:</strong> "Gogo yo-ji han ni torini kimasu." (午後4時半に取りに来ます) = สี่โมงครึ่งมาเอา<br/>
     <strong>ตอนกลับมา:</strong> "Nimotsu, onegai shimasu." (荷物、お願いします) = ขอกระเป๋าหน่อย
   </blockquote>
 </div>

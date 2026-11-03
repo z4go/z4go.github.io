@@ -113,7 +113,7 @@ tags: [osaka2026, bkk, departureday, redeye, tg622]
     <li>🌉 <strong>สะพานอาคาชิจากใต้ตอม่อ</strong> ⭐ — สูงขึ้นไป 65 ม. เห็นสเกลจริง · ที่เดียวที่เห็นสะพานทั้งตัว</li>
     <li>🪟 <strong>ช่องพื้นกระจกบนทางเดิน 47 ม. เหนือทะเล</strong> — ใช้ได้เฉพาะตอนมีแสง จึงมาตอนสาย</li>
     <li>🐋 <strong>วาฬเพชฆาตที่ Suma Sea World</strong> ⭐ — ที่เดียวในญี่ปุ่นตะวันตก · แถวหน้าเปียก</li>
-    <li>⚓ <strong>Meriken Park ตอนไฟติด</strong> — Port Tower + ชิงช้าสวรรค์ + ป้าย BE KOBE · sunset 16:48</li>
+    <li>🚡 <strong>บ่ายเลือก: กระเช้า Sumaura</strong> (ฟ้าใส เห็นสะพานกับช่องแคบจากยอดเขา) <strong>หรือ Meriken Park ตอนไฟติด</strong> (ฟ้าครึ้ม) · sunset 16:48</li>
   </ul>
 
   <p><strong>🎎 Day 4 — Daruma Day:</strong></p>

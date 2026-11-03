@@ -33,9 +33,10 @@ timeline:
     transit: "🅰️ Katsuoji → 🅱️ Umeda · 1. 🔴 **เช็คตารางบัสขาลงทันทีที่ขึ้นถึงวัด** — รอบขาลงบางกว่าขาขึ้น · 2. Hankyu Bus 30 ลงเขา → Minoh-Kayano ~22 นาที ¥430 · 3. Midosuji Line direct → Umeda ~30 นาที ¥430 · 4. ถ้าพลาดบัสรอบที่ตั้งใจ ทั้งวันเลื่อนไป 30 นาที — ช่วงบ่ายยืดหยุ่นพอรับได้ แต่ Harukas ควรถึงก่อน 16:30 ให้ทันพระอาทิตย์ตก"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=34.8656,135.4923&destination=34.7034,135.4976&travelmode=transit
   - time: "12:45–14:00"
-    stop: Lunch — Umeda area (Osaka specialty)
+    stop: 🌳 Picnic lunch — depachika bento → Grand Green Osaka lawn
     cost: "¥1,500"
-    transit: "🍴 หลังเดินทาง 1.5 ชม. หิวแล้ว · เลือกใน LUCUA / Grand Front / Hankyu food court ตามอารมณ์ · option: kitsune udon (Osaka-style) · doteyaki · curry udon · negiyaki"
+    transit: "🅰️ Umeda → 🅱️ Grand Green Osaka · 1. 12:45 ซื้อเบนโตะ / ซูชิ / ขนม ที่ชั้นใต้ดิน (デパ地下) Hankyu หรือ Daimaru Umeda ~15 นาที · 2. เดินไปลานหญ้า Grand Green (Umekita) ~5–10 นาที · 3. นั่งกินชิว ๆ พักขาหลังเดินเขา Katsuo-ji · 4. เตรียมถุงใส่ขยะกลับเอง (ถังขยะหายาก) · ☔ ฝนตก → กินในร้านที่ LUCUA 10F / Grand Front แทน · 13:50 เดินกลับ Umeda"
+    mapUrl: https://www.google.com/maps/search/?api=1&query=Grand+Green+Osaka
   - time: "14:05–14:20"
     stop: Umeda → Yodoyabashi (Kitahama)
     cost: "¥190"
@@ -79,6 +80,9 @@ coords:
   - label: Umeda Station
     lat: 34.7034
     lng: 135.4976
+  - label: Grand Green Osaka (picnic lunch)
+    lat: 34.7065
+    lng: 135.4935
   - label: Minoh-Kayano Station
     lat: 34.8321
     lng: 135.4892
@@ -202,7 +206,15 @@ tags: [osaka2026, katsuoji, daruma, kitahama, nakanoshima, tennoji, abenoharukas
 11:30 ออกจาก Katsuoji ทาง **Hankyu Bus 30** ลงไป Minoh-Kayano (¥430 · ~22 นาที)
 แล้ว **Midosuji Line** direct → Umeda (¥430, 30 นาที) ถึง Umeda ~12:40 หิวพอดี
 
-### 🍴 Lunch — Umeda area (12:45–14:00)
+### 🌳 Lunch — ปิกนิกที่ Grand Green Osaka (12:45–14:00)
+
+ซื้อของกินจาก **ชั้นใต้ดินห้าง (デパ地下)** แล้วไปนั่งบนลานหญ้า **Grand Green Osaka**
+สวนใหม่ติดสถานี Osaka · เที่ยงกลางพฤศจิกาแดดอุ่นพอดี · ได้พักขาก่อนเดินช่วงบ่าย
+
+- **Hankyu Umeda B1 / Daimaru Umeda B1** — depachika เบนโตะ ซูชิกล่อง ขนม · ซื้อแล้วเดินไปสวน ~5–10 นาที
+- 🗑️ ถังขยะสาธารณะหายาก — พกถุงใส่ขยะกลับเอง
+
+**☔ แผนสำรองถ้าฝนตก — กินในร้าน:**
 
 - **LUCUA Osaka 10F** — restaurants 30+ ร้าน · view Umeda
 - **Grand Front Osaka B1 Umekita Floor** — wagyu bowl, sushi, soba, ramen
