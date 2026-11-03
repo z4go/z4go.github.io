@@ -1,12 +1,13 @@
 /**
- * Generates labelled placeholder images for the Osaka trip so the build works
+ * Generates labelled placeholder images for every trip so the build works
  * before real photos exist. Text is rendered in the project's iannnnn-DOG font
  * via @resvg/resvg-js; the result is encoded to JPEG with sharp.
  *
- * Replace the files in src/assets/osaka-2026/ with real images (max 1600px
+ * Replace the files in src/assets/<trip>/ with real images (max 1600px
  * wide, 3:2 hero / 1:1 grid) — frontmatter paths stay the same.
  *
- * Run: bun run placeholders
+ * Run: bun run placeholders            (all trips)
+ *      bun run placeholders <trip>     (one trip, e.g. hongkong-2026)
  */
 import { Resvg } from '@resvg/resvg-js';
 import sharp from 'sharp';
@@ -16,7 +17,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(fileURLToPath(new URL('.', import.meta.url)), '..');
-const OUT = join(ROOT, 'src/assets/osaka-2026');
+const ASSETS = join(ROOT, 'src/assets');
 const FONT_REGULAR = join(ROOT, 'public/iannnnn-DOG/iannnnn-DOG-Regular.ttf');
 const FONT_BOLD = join(ROOT, 'public/iannnnn-DOG/iannnnn-DOG-Bold.ttf');
 
@@ -58,14 +59,23 @@ function fontFamily(ttfPath) {
 
 const FAMILY = fontFamily(FONT_REGULAR) || 'iannnnn-DOG';
 
-const days = [
-  { n: 0, name: 'BKK Red-eye', c1: '#1a1f3a', c2: '#d63346' },
-  { n: 1, name: 'Kyoto Arrival', c1: '#d63346', c2: '#fbad41' },
-  { n: 2, name: 'Arashiyama & teamLab', c1: '#b3283c', c2: '#e8616f' },
-  { n: 3, name: 'Kobe & Akashi Bridge', c1: '#b3283c', c2: '#fbad41' },
-  { n: 4, name: 'Daruma Day', c1: '#d63346', c2: '#fbad41' },
-  { n: 5, name: 'KIX Departure', c1: '#fbad41', c2: '#d63346' },
-];
+const trips = {
+  'osaka-2026': [
+    { n: 0, name: 'BKK Red-eye', c1: '#1a1f3a', c2: '#d63346' },
+    { n: 1, name: 'Kyoto Arrival', c1: '#d63346', c2: '#fbad41' },
+    { n: 2, name: 'Arashiyama & teamLab', c1: '#b3283c', c2: '#e8616f' },
+    { n: 3, name: 'Daruma Day', c1: '#d63346', c2: '#fbad41' },
+    { n: 4, name: 'Kobe & Akashi Bridge', c1: '#b3283c', c2: '#fbad41' },
+    { n: 5, name: 'KIX Departure', c1: '#fbad41', c2: '#d63346' },
+  ],
+  'hongkong-2026': [
+    { n: 1, name: 'Harbour Arrival', c1: '#1a1f3a', c2: '#d63346' },
+    { n: 2, name: 'Central & The Peak', c1: '#d63346', c2: '#fbad41' },
+    { n: 3, name: "Dragon's Back", c1: '#b3283c', c2: '#fbad41' },
+    { n: 4, name: 'Lantau & Tai O', c1: '#d63346', c2: '#e8616f' },
+    { n: 5, name: 'Fly Home', c1: '#fbad41', c2: '#d63346' },
+  ],
+};
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
@@ -92,7 +102,7 @@ function poster(w, h, c1, c2, big, label) {
 }
 
 async function emit(rel, w, h, c1, c2, big, label) {
-  const file = join(OUT, rel);
+  const file = join(ASSETS, rel);
   await mkdir(dirname(file), { recursive: true });
   const resvg = new Resvg(poster(w, h, c1, c2, big, label), {
     font: {
@@ -103,11 +113,20 @@ async function emit(rel, w, h, c1, c2, big, label) {
   });
   const png = resvg.render().asPng();
   await sharp(png).jpeg({ quality: 82 }).toFile(file);
-  console.log('  ✓ src/assets/osaka-2026/' + rel);
+  console.log('  ✓ src/assets/' + rel);
 }
 
 console.log(`Generating placeholder images (font: ${FAMILY})…`);
-for (const d of days) {
-  await emit(`day-${d.n}/hero.jpg`, 1600, 1067, d.c1, d.c2, `Day ${d.n}`, d.name);
+const only = process.argv[2];
+if (only && !trips[only]) {
+  console.error(`Unknown trip "${only}". Known: ${Object.keys(trips).join(', ')}`);
+  process.exit(1);
+}
+
+for (const [trip, days] of Object.entries(trips)) {
+  if (only && trip !== only) continue;
+  for (const d of days) {
+    await emit(`${trip}/day-${d.n}/hero.jpg`, 1600, 1067, d.c1, d.c2, `Day ${d.n}`, d.name);
+  }
 }
 console.log('Done.');
