@@ -1,122 +1,154 @@
 ---
 day: 3
-title: Dragon's Back · Monster Building · Kennedy Town
+title: Tram · Monster Building · Quarry Bay · Temple St Night
 date: 2026-12-13
-location: Shau Kei Wan → Shek O → Quarry Bay → Kennedy Town → Jordan
-weather: ☀️ Clear · 19°C
-summary: เช้าออก MTR ไป Shau Kei Wan ต่อบัส 9 ขึ้นเส้นเดินเขา Dragon's Back สันเขาเลียบทะเล 2.5–3 ชม. ลงไปจบที่หาด Big Wave Bay กินข้าวเที่ยง · บ่ายถ่าย Monster Building ที่ Quarry Bay · ออกก่อน 16:00 นั่ง Island Line ไป Kennedy Town รอพระอาทิตย์ตกที่ท่าว่ายน้ำไซวาน · ค่ำไปตลาดกลางคืน Temple Street กินข้าวหม้อดินกับขนมไข่
+location: Admiralty → Tai Koo → Quarry Bay → Tsim Sha Tsui → Jordan → Mong Kok
+weather: 🌦️ Light rain in the morning · 19–24°C (AccuWeather, long-range)
+summary: วันอาทิตย์เริ่มสายหลังฝนเช้า · นั่งรถรางดิงดิงชั้นบนยาว ๆ จาก Admiralty ไป Tai Koo กินโจ๊กกับบะหมี่ ถ่ายบันไดแดง Tai Koo กับ Monster Building แล้วนั่งพักริมอ่าว Quarry Bay Park · บ่ายกลับโรงแรมพักขาก่อนวันเดินเขา · เย็นเดินเล่นริมอ่าว TST ช่วง blue hour · ค่ำกินข้าวหม้อดิน Temple Street แล้วถ่ายป้ายไฟนีออนที่ Mong Kok — ไม่ต้องนั่งบัสเลยทั้งวัน
 status: todo
 hero: ../../../assets/hongkong-2026/day-3/hero.jpg
-heroAlt: สันเขา Dragon's Back มองลงไปเห็นอ่าว Shek O
+heroAlt: ลานกลาง Monster Building ที่ Quarry Bay มองขึ้นเห็นห้องพักซ้อนกัน
 stats:
   steps: 0
-  spent: "HK$300"
-  stops: 9
+  spent: "HK$250"
+  stops: 8
   photos: 0
 timeline:
-  - time: "08:00–08:40"
-    stop: MTR → Shau Kei Wan
-    cost: "HK$15"
-    transit: "🅰️ Tsim Sha Tsui → 🅱️ Shau Kei Wan · 1. Tsuen Wan Line → Admiralty · 2. เปลี่ยน Island Line (ทิศ Chai Wan) → Shau Kei Wan · 3. ออก Exit A3 ไปท่ารถบัส · ซื้อน้ำ + ขนมที่ 7-Eleven ในสถานี — บนเส้นเดินไม่มีร้าน"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tsim+Sha+Tsui+Station&destination=Shau+Kei+Wan+Station&travelmode=transit
-  - time: "08:40–09:00"
-    stop: Bus 9 → To Tei Wan
-    cost: "HK$8"
-    transit: "🅰️ Shau Kei Wan Bus Terminus → 🅱️ To Tei Wan · 1. บัส 9 (ปลายทาง Shek O) · 2. ลงป้าย **To Tei Wan** — กดกริ่งเมื่อเห็นป้ายทางเดิน Dragon's Back · ~20 นาที"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Shau+Kei+Wan+Station&destination=To+Tei+Wan+Dragon's+Back&travelmode=transit
-  - time: "09:00–12:00"
-    stop: 🐉 Dragon's Back trail
+  - time: "10:30–11:20"
+    stop: 🍳 มื้อสาย (รอฝนเช้าหยุด)
+    cost: "HK$60"
+    transit: 🏨 ฝนช่วงเช้าตามพยากรณ์ — กินมื้อสายแถวโรงแรมแบบไม่รีบ · ร้านชาจานเต็งแถว Prat Ave / Granville Rd
+  - time: "11:20–11:45"
+    stop: 🏨 OASIS AVENUE → MTR TST → Admiralty
+    cost: "HK$10"
+    transit: 🚶 เดิน ~3 นาทีไป MTR TST · Tsuen Wan Line → Admiralty 1 สถานี · ออกไปถนน Queensway หาป้ายรถรางทิศตะวันออก (ปลายทาง Shau Kei Wan / North Point)
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&destination=22.2784,114.1650&travelmode=transit
+  - time: "11:45–12:35"
+    stop: 🚋 รถรางดิงดิง Admiralty → Tai Koo
+    cost: "HK$3"
+    transit: "🚋 ขึ้นสายที่ไปทาง Shau Kei Wan · **ชั้นบนแถวหน้า** · ผ่าน Wan Chai → Causeway Bay → North Point → Quarry Bay ~50 นาที · แตะ Octopus ตอนลงประตูหน้า · ลงแถว King's Road / Tai Koo"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2784,114.1650&destination=22.2851,114.2165&travelmode=transit
+  - time: "12:45–13:30"
+    stop: 🍜 Lunch — Congee and Noodle Shop (Kerry Centre)
+    cost: "HK$60"
+    transit: "🅰️ ป้ายรถราง King's Road → 🅱️ Shop 2A, 2F, Kerry Centre, 683 King's Road · โจ๊ก + บะหมี่ ร้านราคาประหยัดที่ Michelin แนะนำ · อิ่มแต่เบา · ⚠️ ยังไม่ได้เช็คว่าเปิดวันอาทิตย์ไหม — ปิด → ร้านชาจานเต็งแถว King's Road / Tai Koo"
+    mapUrl: https://www.google.com/maps/search/?api=1&query=Congee+and+Noodle+Shop+Kerry+Centre+683+King's+Road+Quarry+Bay
+  - time: "13:30–13:45"
+    stop: 🔴 Tai Koo Exit B — บันไดแดง + ถนนตึกเก่า
     cost: "—"
-    transit: "🥾 1. ขึ้นชันช่วงแรก ~30 นาที · 2. สันเขาเลียบ Shek O Peak = วิวทะเลสองฝั่ง จุดถ่ายหลัก · 3. ลงตามป้ายไป **Big Wave Bay** · รวม 2.5–3 ชม. · แดดแรง ไม่มีร่มเงาบนสัน · ใส่รองเท้าที่ยึดเกาะดี"
-  - time: "12:00–13:30"
-    stop: 🏖️ Big Wave Bay — lunch
-    cost: "HK$80"
-    transit: 🍜 ร้านเล็กริมหาดหลายร้าน · บะหมี่ / ข้าวผัด / ของทอด · นั่งพักเท้าดูคนเล่นเซิร์ฟ
-  - time: "13:30–14:30"
-    stop: Minibus 9 + MTR → Quarry Bay
-    cost: "HK$20"
-    transit: "🅰️ Big Wave Bay → 🅱️ Quarry Bay · 1. มินิบัส 9 จากหาดกลับ Shau Kei Wan · 2. MTR Island Line ทิศ Kennedy Town 3 สถานี → Quarry Bay · 3. Exit A → เดิน ~5 นาที"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Big+Wave+Bay&destination=Yick+Cheong+Building&travelmode=transit
-  - time: "14:30–16:00"
-    stop: 🏢 Monster Building (Yick Cheong Building)
+    transit: 📸 มุมบันไดสีแดงทางออก B · ขึ้นถนนใหญ่ King's Road ถ่ายตึกอพาร์ตเมนต์เก่ามีต้นไม้กับรถรางวิ่งผ่าน · เดินไป Quarry Bay ~10 นาที
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2851,114.2165&destination=22.2840,114.2123&travelmode=walking
+  - time: "13:45–14:45"
+    stop: 🏢 Monster Building (Yick Cheong / Yick Fat)
+    cost: "HK$70"
+    transit: "📸 ลานกลางตึก แหงนขึ้นเห็นห้องพักซ้อนกันทุกด้าน · **ห้ามขาตั้ง ห้ามโดรน** เป็นที่พักอาศัยจริง พูดเบา ๆ · วันอาทิตย์คนต่อคิวถ่าย — รอจังหวะ"
+    mapUrl: https://www.google.com/maps/search/?api=1&query=22.2840,114.2123
+  - time: "14:45–15:30"
+    stop: 🌊 Quarry Bay Park — ทางเดินริมอ่าว
     cost: "—"
-    transit: "📸 1. ลานกลางตึก ถ่ายแหงนขึ้นเห็นห้องพักซ้อนกันทุกด้าน · 2. **ห้ามขาตั้ง ห้ามโดรน** เป็นที่พักอาศัยจริง พูดเบา ๆ · 3. อาทิตย์คนเยอะ — รอจังหวะคนเดินออกจากเฟรม · 4. **ออกไม่เกิน 16:00**"
-  - time: "16:00–16:40"
-    stop: MTR Island Line → Kennedy Town
+    transit: "🌊 เดินจาก Monster Building ~10 นาที · ทางเดินริมอ่าว มองข้ามน้ำไปเกาลูนฝั่งตะวันออก (Kai Tak / Kwun Tong) · นั่งพักก่อนไปต่อ · ⚠️ ยังไม่ได้เช็คเวลาเปิด"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2840,114.2123&destination=22.2886,114.2156&travelmode=walking
+  - time: "15:30–17:00"
+    stop: 🏨 กลับโรงแรมพัก
     cost: "HK$12"
-    transit: "🅰️ Quarry Bay → 🅱️ Kennedy Town · 1. Island Line สายเดียวยาวถึงปลายทาง ~25 นาที · 2. Exit C → เดิน ~10 นาทีไปตาม Victoria Road"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Quarry+Bay+Station&destination=Sai+Wan+Swimming+Shed&travelmode=transit
-  - time: "16:40–18:00"
-    stop: 🌅 Sai Wan Swimming Shed — sunset
+    transit: "🅰️ Quarry Bay → 🅱️ Tsim Sha Tsui · Island Line → Admiralty · เปลี่ยน Tsuen Wan Line → TST ~25 นาที · พักขา ชาร์จแบตกล้อง โอนไฟล์ · เตรียมเป้สำหรับวันเดินเขาพรุ่งนี้"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Quarry+Bay+Station&destination=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&travelmode=transit
+  - time: "17:00–18:30"
+    stop: 🌆 TST waterfront — blue hour (ใกล้โรงแรม)
     cost: "—"
-    transit: "📸 1. สะพานไม้ยื่นลงทะเล · พระอาทิตย์ตก ~17:43 ตรงฉากหลังพอดี · 2. คนต่อคิวถ่ายบนสะพาน — มาก่อน 30–45 นาทีถึงจะได้จังหวะ · 3. บันไดลงชัน ระวังลื่น"
-  - time: "19:00–21:00"
-    stop: 🏮 Temple Street Night Market — claypot rice + egg waffle
+    transit: "🚶 เดินลงริมอ่าว ~10 นาที · Avenue of Stars / หอนาฬิกา · พระอาทิตย์ตก ~17:43 แล้ว blue hour · ไม่ต้องรีบ เดินเล่นตามสบาย"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&destination=Avenue+of+Stars+Hong+Kong&travelmode=walking
+  - time: "18:30–18:45"
+    stop: MTR Tsim Sha Tsui → Jordan
+    cost: "HK$5"
+    transit: 🚇 Tsuen Wan Line 1 สถานี → Jordan · เดินไป Temple St ~5–10 นาที
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tsim+Sha+Tsui+Station&destination=22.3085,114.1705&travelmode=transit
+  - time: "18:45–20:00"
+    stop: 🏮 Temple Street — claypot rice
     cost: "HK$120"
-    transit: "🅰️ Kennedy Town → 🅱️ Jordan · 1. Island Line → Admiralty · 2. Tsuen Wan Line → Jordan · 3. Exit A → Temple Street · 4. **ข้าวหม้อดิน** ร้านเปิดถึงดึก · **ขนมไข่ฮ่องกง (gai daan jai)** รถเข็นแถวนั้น · เงินสด"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Kennedy+Town+Station&destination=Temple+Street+Night+Market&travelmode=transit
+    transit: "🅰️ Yau Ma Tei Station → 🅱️ 15 Temple St เดิน ~5 นาที · **Hing Kee (15 Temple St)** ข้าวหม้อดิน เปิดหัวค่ำ คิวยาว · ขนมไข่จากรถเข็น · เงินสด · ⚠️ เวลาเปิดไม่แน่นอน เช็ค IG @hingkeehk / โทร 2384 3647"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.3124,114.1708&destination=22.3085,114.1705&travelmode=walking
+  - time: "20:00–20:40"
+    stop: 🌃 Mong Kok neon — สะพานลอย Exit B3
+    cost: "HK$5"
+    transit: "📸 🅰️ Temple St (Hing Kee) → 🅱️ MTR Mong Kok · เดินขึ้นเหนือตาม Nathan Rd ~15 นาที (ลิงก์แผนที่) หรือ MTR Yau Ma Tei → Mong Kok 1 สถานี · ขึ้นสะพานลอยแถว **Exit B3** (ป้ายในสถานีบอกทาง) ถ่ายป้ายไฟ รถ คนข้ามถนน · 😴 **เหนื่อย → ข้าม กลับโรงแรมเลย**"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.3085,114.1705&destination=22.3193,114.1694&travelmode=walking
+  - time: "20:45"
+    stop: 🏨 MTR Mong Kok → Tsim Sha Tsui
+    cost: "HK$5"
+    transit: 🚇 Tsuen Wan Line สายเดียว 3 สถานี ~8 นาที · เดินกลับโรงแรม ~3 นาที
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Mong+Kok+Station&destination=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&travelmode=transit
 coords:
-  - label: Shau Kei Wan Station
-    lat: 22.2795
-    lng: 114.2290
-  - label: Dragon's Back trailhead (To Tei Wan)
-    lat: 22.2452
-    lng: 114.2367
-  - label: Shek O Peak (ridge)
-    lat: 22.2353
-    lng: 114.2440
-  - label: Big Wave Bay
-    lat: 22.2465
-    lng: 114.2465
+  - label: Admiralty Station (tram stop)
+    lat: 22.2784
+    lng: 114.1650
+  - label: Tai Koo Station
+    lat: 22.2851
+    lng: 114.2165
   - label: Monster Building
-    lat: 22.2840
-    lng: 114.2135
-  - label: Sai Wan Swimming Shed
-    lat: 22.2833
-    lng: 114.1239
-  - label: Temple Street Night Market
-    lat: 22.3060
-    lng: 114.1700
+    lat: 22.284
+    lng: 114.2123
+  - label: Quarry Bay Park
+    lat: 22.2886
+    lng: 114.2156
+  - label: Hing Kee Claypot Rice (Temple St)
+    lat: 22.3085
+    lng: 114.1705
+  - label: Mong Kok Station
+    lat: 22.3193
+    lng: 114.1694
 references:
-  - title: Dragon's Back — trail guide
-    url: https://www.discoverhongkong.com/eng/explore/great-outdoor/hiking/dragons-back.html
-    icon: 🐉
-  - title: Hong Kong Observatory — 9-day forecast
-    url: https://www.hko.gov.hk/en/wxinfo/fnd/fnd.htm
-    icon: ☀️
-  - title: Temple Street Night Market
-    url: https://www.discoverhongkong.com/eng/explore/shopping/temple-street-night-market.html
+  - title: Hong Kong Tramways
+    url: https://www.hktramways.com/en/
+    icon: 🚋
+  - title: Temple Street claypot rice guide
+    url: https://www.temple-street-night-market.hk/temple-street-clay-pot-rice-complete-guide
     icon: 🏮
-tags: [hongkong2026, dragonsback, hiking, bigwavebay, monsterbuilding, kennedytown, sunset, templestreet]
+tags: [hongkong2026, tram, taikoo, monsterbuilding, quarrybay, bluehour, templestreet, claypot, mongkok, neon]
 ---
 
-วันที่หนักขาที่สุดของทริป — **เช้าเดินเขา บ่ายถ่ายตึก เย็นรอพระอาทิตย์ตก**
+วันในเมืองเต็มวัน — **รถราง → ตึก → ริมอ่าว → พักที่โรงแรม → ไฟนีออน** ไม่ต้องนั่งบัสเลย
 
 <div class="callout">
   <strong>📋 Day 3 — ของที่ลืมง่าย</strong>
   <ul>
-    <li><strong>💧 น้ำ 1.5 ลิตร + ขนม</strong> — ซื้อที่ Shau Kei Wan · บน Dragon's Back ไม่มีร้าน</li>
-    <li><strong>🧢 หมวก + กันแดด</strong> — บนสันเขาไม่มีร่มเงาเลย</li>
-    <li><strong>⏰ ออกจาก Monster Building ไม่เกิน 16:00</strong> — ช้ากว่านี้ไปถึงท่าว่ายน้ำไม่ทันคิวถ่ายก่อนพระอาทิตย์ตก</li>
-    <li><strong>🌧️ เช็คพยากรณ์คืนก่อน</strong> — ถ้าอาทิตย์ฟ้าหม่นหรือฝน สลับกับวันจันทร์ (ลันเตา) ได้ทั้งวัน</li>
+    <li><strong>🌧️ ฝนเช้าไม่เป็นไร</strong> — ออกจากโรงแรม ~11:20</li>
+    <li><strong>🏢 Monster Building ห้ามขาตั้ง/โดรน</strong> — คนอยู่จริง ถ่ายเสร็จแล้วไป</li>
+    <li><strong>😴 บ่ายกลับโรงแรมพัก</strong> — พรุ่งนี้ตื่นเช้าเดินเขา · ชาร์จแบต + เตรียมเป้</li>
+    <li><strong>🏮 Hing Kee คิวยาวหัวค่ำ + เงินสด</strong> — เช็คเวลาเปิด IG @hingkeehk · เหนื่อย → ข้าม Mong Kok กลับโรงแรมเลย</li>
   </ul>
 </div>
 
-## Dragon's Back
+## Food
 
-เส้นเดินเขาที่ดังที่สุดของฮ่องกง เพราะ **ได้วิวทะเลสองฝั่งตลอดสันเขา** โดยไม่ต้องปีนยาก
-ช่วงแรกชันหน่อย พอขึ้นสันแล้วเดินสบาย · จบที่ **Big Wave Bay** หาดเล็กที่ได้นั่งกินข้าวพักเท้า
+| มื้อ | ร้าน | หมายเหตุ |
+|---|---|---|
+| สาย | ร้านชาจานเต็งแถวโรงแรม | ไม่ต้องรีบ |
+| เที่ยง | **Congee and Noodle Shop** (2F Kerry Centre, 683 King's Road) | โจ๊ก + บะหมี่ · Michelin ราคาประหยัด · ⚠️ เช็คว่าเปิดวันอาทิตย์ |
+| เย็น | **Hing Kee** ข้าวหม้อดิน (15 Temple St) | คิวยาว · เงินสด · เช็คเวลาเปิด IG @hingkeehk |
+| ของว่าง | ขนมไข่ (gai daan jai) รถเข็นแถว Temple St | เงินสด |
 
-## Monster Building
+## Shot list
 
-ตึกที่อยู่อาศัยห้าหลังล้อมลานกลาง — แหงนกล้องขึ้นแล้วได้ภาพห้องพักซ้อนกันเต็มเฟรม
-**คนอยู่จริง** — ไม่ตั้งขาตั้ง ไม่ส่งเสียง ถ่ายเสร็จแล้วไป
+**📷 Fuji X100VI**
+- **รถรางชั้นบน** — ถ่ายผ่านกระจกหน้า เห็นป้ายร้านกับรถรางคันหน้า
+- **Tai Koo Exit B** — บันไดแดง · ถนนตึกเก่ามีรถรางวิ่งผ่าน (รอจังหวะรถรางเข้าเฟรม)
+- **Monster Building** — แหงนขึ้นตรงกลางลาน ห้องซ้อนกันเต็มเฟรม · แนวตั้ง
+- **Quarry Bay Park** — ทางเดินริมอ่าว ตึกฝั่งเกาลูน
+- **TST waterfront blue hour** — หอนาฬิกา + เส้นขอบฟ้าฝั่งเกาะ (มุมต่างจาก Day 1)
+- **Mong Kok** — ป้ายไฟ + รถแท็กซี่ · shutter ช้าแบบ panning · ND ในตัว
 
-## ท่าว่ายน้ำไซวาน
+**🎥 Insta360**
+- นั่งรถรางชั้นบน — hyperlapse ยาว ๆ Admiralty → Wan Chai → Causeway Bay → Tai Koo
+- Walk-through เข้าลาน Monster Building (หมุนรอบตัวให้เห็นตึกล้อม 360°)
+- Walk-through Temple St / Mong Kok กลางคืน
 
-สะพานไม้เล็ก ๆ ยื่นลงทะเลฝั่งตะวันตกของเกาะ · พระอาทิตย์ตกลงฉากหลังพอดี
-คนมารอถ่ายบนสะพานเป็นคิว — **มาก่อน 30–45 นาที** ถึงจะได้ช่องว่าง
+## Outfit
 
-## Temple Street ปิดวัน
-
-ข้ามกลับเกาลูนไปตลาดกลางคืน · **ข้าวหม้อดิน** ก้นหม้อกรอบ กับ **ขนมไข่** ร้อน ๆ จากรถเข็น
+| | ใส่ |
+|---|---|
+| 👕 | เสื้อยืด + เชิ้ตแขนสั้นเปิดกระดุม |
+| 👖 | **Wide สีน้ำตาลเข้ม** (ถ้าเปียกฝนเช้าก็แห้งเร็ว) |
+| 🧥 | Blouson ดำ — ใส่ตอนเย็นริมอ่าว TST |
+| 👟 | ถุงเท้าธรรมดา · New Balance |
+| 🎒 | ร่มพับ · power bank |
