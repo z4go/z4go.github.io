@@ -1,111 +1,155 @@
 ---
 day: 4
-title: Lantau — Ngong Ping · Big Buddha · Tai O
+title: Dragon's Back · Big Wave Bay · Kennedy Town Sunset
 date: 2026-12-14
-location: Tung Chung → Ngong Ping → Tai O
-weather: ⛅ Partly cloudy · 18°C
-summary: วันจันทร์คนน้อย ออก MTR ไป Tung Chung ขึ้นกระเช้า Ngong Ping 360 ตอนเปิด 10:00 · ขึ้นบันได 268 ขั้นไปพระใหญ่เทียนถาน · เที่ยงกินมังสวิรัติวัดโป่วหลิน · บ่ายนั่งบัส 21 ไปหมู่บ้านชาวประมงไทโอ บ้านไม้ค้ำถ่อ ของกินทานเล่น นั่งเรือเล็ก แล้วรอถ่ายพระอาทิตย์ตก · กลับด้วยบัส 11 กินข้าวเย็นที่ Citygate
+location: Shau Kei Wan → Dragon's Back → Big Wave Bay → Kennedy Town
+weather: 🌦️ Light rain in the afternoon · 17–22°C (AccuWeather, long-range)
+summary: วันจันทร์คนน้อย เช้าออกไป Shau Kei Wan ต่อบัส 9 เดิน Dragon's Back สันเขาเลียบทะเล (มีแผนสำรองถ้าฝนเช้า) · ลงหาด Big Wave Bay แล้วกลับมากินบะหมี่ลูกชิ้นปลา On Lee · นั่ง Island Line ไป Kennedy Town นั่งพักริมทะเลนาน ๆ ถ่ายสนามบาสลอดรั้ว แล้วรอพระอาทิตย์ตกที่ท่าว่ายน้ำไซวาน · ค่ำกินสบาย ๆ แล้วกลับไปพักเร็ว
 status: todo
 hero: ../../../assets/hongkong-2026/day-4/hero.jpg
-heroAlt: บ้านไม้ค้ำถ่อริมน้ำหมู่บ้านไทโอตอนพระอาทิตย์ตก
+heroAlt: สันเขา Dragon's Back มองลงไปเห็นอ่าว Shek O
 stats:
   steps: 0
-  spent: "HK$500"
-  stops: 8
+  spent: "HK$300"
+  stops: 10
   photos: 0
 timeline:
-  - time: "09:00–09:45"
-    stop: MTR → Tung Chung
-    cost: "HK$20"
-    transit: "🅰️ Tsim Sha Tsui → 🅱️ Tung Chung · 1. Tsuen Wan Line → Lai King · 2. เปลี่ยน Tung Chung Line → Tung Chung (ปลายทาง) · ~45 นาที · 3. Exit B → เดิน 3 นาทีถึงสถานีกระเช้า"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tsim+Sha+Tsui+Station&destination=Tung+Chung+Station&travelmode=transit
-  - time: "10:00–10:30"
-    stop: 🚡 Ngong Ping 360 cable car
-    cost: "HK$200"
-    transit: "🚡 1. **วันธรรมดาเปิด 10:00** — ไปถึงก่อนเพื่อต่อคิวหัวแถว · 2. ตั๋วซื้อออนไลน์ล่วงหน้า · 3. นั่ง ~25 นาที ข้ามอ่าว Tung Chung ขึ้นเขา · 4. ฝั่งหันหลังให้สนามบินได้วิวเครื่องบินขึ้นลง"
-  - time: "10:45–12:00"
-    stop: 🗿 Tian Tan Buddha — 268 ขั้น
+  - time: "07:05–07:15"
+    stop: 🏨 OASIS AVENUE → MTR Tsim Sha Tsui
     cost: "—"
-    transit: "🅰️ Ngong Ping Village → 🅱️ Big Buddha · 1. เดินผ่านหมู่บ้าน ~10 นาที · 2. บันได 268 ขั้น ~15 นาที · 3. มุมถ่ายดีสุดคือจากตีนบันได แหงนขึ้นเห็นองค์พระเต็ม"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Ngong+Ping+Village&destination=Tian+Tan+Buddha&travelmode=walking
-  - time: "12:00–13:00"
-    stop: 🥢 Po Lin Monastery — vegetarian lunch
-    cost: "HK$100"
-    transit: 🍲 โรงอาหารวัดฝั่งตรงข้ามพระใหญ่ · ชุดมังสวิรัติ · กินแล้วเดินดูวิหารต่อได้
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tian+Tan+Buddha&destination=Po+Lin+Monastery&travelmode=walking
-  - time: "13:00–13:30"
-    stop: Bus 21 → Tai O
+    transit: "🚶 ออกจากโรงแรม 07:05 · เดิน ~3 นาทีไป MTR TST Exit A2/D1 · เช็คในเป้ — น้ำ หมวก กันแดด ฮู้ด แบตกล้อง"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&destination=Tsim+Sha+Tsui+Station&travelmode=walking
+  - time: "07:15–08:00"
+    stop: MTR → Shau Kei Wan + มื้อเช้า
+    cost: "HK$50"
+    transit: "🅰️ Tsim Sha Tsui → 🅱️ Shau Kei Wan · Tsuen Wan Line → Admiralty · เปลี่ยน Island Line → Shau Kei Wan ~30 นาที · กินเช้าร้านชาจานเต็งแถวสถานี (On Lee เปิด 09:00 ไม่ทัน) · **ซื้อน้ำ 1.5 ลิตร + ขนมที่ 7-Eleven** — บนเส้นเดินไม่มีร้าน"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tsim+Sha+Tsui+Station&destination=Shau+Kei+Wan+Station&travelmode=transit
+  - time: "08:00–08:40"
+    stop: Bus 9 → To Tei Wan
     cost: "HK$8"
-    transit: "🅰️ Ngong Ping Bus Terminus → 🅱️ Tai O · บัส 21 ~20 นาที · ทางลงเขาคดเคี้ยว นั่งฝั่งซ้ายเห็นทะเล"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Ngong+Ping+Bus+Terminus&destination=Tai+O&travelmode=transit
-  - time: "13:30–17:40"
-    stop: 🏘️ Tai O — stilt houses + boat ride + sunset
-    cost: "HK$80"
-    transit: "📸 1. เดินตลาดปลาแห้ง ของกินทานเล่น (ขนมไข่ ปลาหมึกย่าง) · 2. **เรือเล็กรอบหมู่บ้าน** ~HK$30–50 ลอดใต้บ้านไม้ค้ำถ่อ · 3. ช่วงท้ายไปรอที่ปลายหมู่บ้านฝั่งทะเล · พระอาทิตย์ตก ~17:43"
-  - time: "18:00–19:00"
-    stop: Bus 11 → Tung Chung
-    cost: "HK$15"
-    transit: "🅰️ Tai O Bus Terminus → 🅱️ Tung Chung · บัส 11 ~50 นาที · ช่วงเย็นคิวยาว ไปต่อแถวก่อน 18:00"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tai+O+Bus+Terminus&destination=Tung+Chung+Station&travelmode=transit
-  - time: "19:00–20:30"
-    stop: 🍽️ Citygate Outlets — dinner → MTR กลับ
-    cost: "HK$120"
-    transit: 🛍️ อยู่ติดสถานี Tung Chung · ศูนย์อาหารหลายร้าน · เสร็จแล้ว MTR ย้อนเส้นเดิมกลับจิมซาจุ่ย ~45 นาที
+    transit: "🅰️ Shau Kei Wan Bus Terminus (Exit A3) → 🅱️ To Tei Wan · บัส 9 (ปลายทาง Shek O) · ลงป้าย **To Tei Wan** ตรงป้ายทางเดิน Dragon's Back ~20 นาที"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Shau+Kei+Wan+Station&destination=22.2268,114.2398&travelmode=transit
+  - time: "08:45–11:45"
+    stop: 🐉 Dragon's Back trail
+    cost: "—"
+    transit: "🥾 ขึ้นชันช่วงแรก ~30 นาที · สันเขาเลียบ Shek O Peak = วิวทะเลสองฝั่ง · ลงตามป้ายไป **Big Wave Bay** · รวม 2.5–3 ชม. · ไม่มีร่มเงาบนสัน · 🌧️ **ถ้าฝนตกคืนก่อน/เช้านี้ ทางลื่น → สลับวัน**"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2268,114.2398&destination=22.2465,114.2468&travelmode=walking
+    refUrl: https://www.facebook.com/groups/460841417592516/posts/2582280435448593/
+  - time: "11:45–12:30"
+    stop: 🏖️ Big Wave Bay — พัก
+    cost: "HK$30"
+    transit: 🏖️ นั่งพักเท้าดูคนเล่นเซิร์ฟ · น้ำ/ของว่างจากแผงริมหาด · รูดซิปเสื้อลง ปล่อยให้แห้งตอนนั่งพัก
+    mapUrl: https://www.google.com/maps/search/?api=1&query=22.2465,114.2468
+    refUrl: https://www.instagram.com/reels/DVEFmNNj7L-/
+  - time: "12:30–13:30"
+    stop: 🍜 On Lee Noodle — Shau Kei Wan
+    cost: "HK$45"
+    transit: "🅰️ Big Wave Bay → 🅱️ 22 Shau Kei Wan Main St East · มินิบัส 9 กลับ Shau Kei Wan ~20 นาที · **On Lee (安利魚蛋粉麵)** บะหมี่ลูกชิ้นปลา · เปิด 09:00–19:00 · บางเว็บว่าปิดวันพฤหัส (วันนี้จันทร์ ✅) · Exit B2"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2465,114.2468&destination=22.2804,114.2304&travelmode=transit
+  - time: "13:30–14:15"
+    stop: MTR Island Line → Kennedy Town
+    cost: "HK$12"
+    transit: 🅰️ Shau Kei Wan → 🅱️ Kennedy Town · Island Line สายเดียวสุดสาย ~35 นาที · นั่งพักขาบนรถ
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Shau+Kei+Wan+Station&destination=Kennedy+Town+Station&travelmode=transit
+  - time: "14:15–16:30"
+    stop: 🌊 Kennedy Town — ริมทะเล + สนามบาส
+    cost: "—"
+    transit: "📸 1. Exit C → **สนามบาส/สนามเด็กเล่น** แถว Forbes St ถ่ายลอดช่องรั้วออกไปเห็นทะเล · 2. เดินเลียบ **Belcher Bay Promenade** ริมทะเล · นั่งพักนาน ๆ หลังเดินเขา · ไม่แวะคาเฟ่"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Kennedy+Town+Station&destination=22.2811,114.1276&travelmode=walking
+    refUrl: https://www.instagram.com/p/DczpQegNZ25/
+  - time: "16:30–18:00"
+    stop: 🌅 Sai Wan Swimming Shed — sunset
+    cost: "—"
+    transit: "📸 สะพานไม้ยื่นลงทะเล · พระอาทิตย์ตก ~17:43 ตรงฉากหลัง · คนต่อคิวถ่ายบนสะพาน — มาก่อน 30–45 นาที · บันไดลงชัน ระวังลื่น"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2851,114.1290&destination=22.2798,114.1175&travelmode=walking
+    refUrl: https://www.instagram.com/p/DXEQ5EQj78y/
+  - time: "18:00–19:30"
+    stop: 🍽️ Dinner → กลับโรงแรมพัก
+    cost: "HK$100"
+    transit: "🍜 กินเย็นสบาย ๆ แถว Kennedy Town (ร้านแถว Catchick St / Smithfield) หรือนั่ง MTR กลับไปกินแถวโรงแรม · Kennedy Town → Admiralty → Tsim Sha Tsui ~30 นาที · ซักเสื้อ DRY-EX + กางเกง Wide · นอนเร็ว"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Kennedy+Town+Station&destination=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&travelmode=transit
 coords:
-  - label: Tung Chung Station
-    lat: 22.2894
-    lng: 113.9415
-  - label: Ngong Ping Village
-    lat: 22.2563
-    lng: 113.9017
-  - label: Tian Tan Buddha
-    lat: 22.2540
-    lng: 113.9049
-  - label: Po Lin Monastery
-    lat: 22.2557
-    lng: 113.9078
-  - label: Tai O
-    lat: 22.2532
-    lng: 113.8622
-  - label: Citygate Outlets
-    lat: 22.2890
-    lng: 113.9405
+  - label: Shau Kei Wan Station
+    lat: 22.2795
+    lng: 114.2290
+  - label: Dragon's Back trailhead (To Tei Wan)
+    lat: 22.2268
+    lng: 114.2398
+  - label: Shek O Peak (ridge)
+    lat: 22.2353
+    lng: 114.2440
+  - label: Big Wave Bay
+    lat: 22.2465
+    lng: 114.2465
+  - label: On Lee Noodle
+    lat: 22.2804
+    lng: 114.2304
+  - label: Kennedy Town basketball court (Forbes St Playground)
+    lat: 22.2811
+    lng: 114.1276
+  - label: Belcher Bay Promenade
+    lat: 22.2851
+    lng: 114.1290
+  - label: Kennedy Town Station
+    lat: 22.2815
+    lng: 114.1290
+  - label: Sai Wan Swimming Shed
+    lat: 22.2798
+    lng: 114.1175
 references:
-  - title: Ngong Ping 360 — tickets & operating hours
-    url: https://www.np360.com.hk/en/
-    icon: 🚡
-  - title: Po Lin Monastery
-    url: https://www.plm.org.hk/eng/home.php
-    icon: 🗿
-  - title: Tai O — Discover Hong Kong
-    url: https://www.discoverhongkong.com/eng/explore/culture/tai-o.html
-    icon: 🏘️
-tags: [hongkong2026, lantau, ngongping360, bigbuddha, polin, taio, sunset]
+  - title: Dragon's Back — trail guide
+    url: https://www.discoverhongkong.com/eng/explore/great-outdoor/hiking/dragons-back.html
+    icon: 🐉
+  - title: Hong Kong Observatory — 9-day forecast
+    url: https://www.hko.gov.hk/en/wxinfo/fnd/fnd.htm
+    icon: ☀️
+  - title: On Lee Noodle — Time Out
+    url: https://www.timeout.com/hong-kong/restaurants/on-lee-noodle
+    icon: 🍜
+tags: [hongkong2026, dragonsback, hiking, bigwavebay, onlee, kennedytown, sunset]
 ---
 
-วันที่ไกลจากเมืองที่สุด — **เลือกวันจันทร์เพราะคนน้อยกว่าเสาร์-อาทิตย์มาก** ทั้งคิวกระเช้าและในหมู่บ้าน
+วันเดินเขา — **เช้าเดิน Dragon's Back บ่ายนั่งพักริมทะเล เย็นพระอาทิตย์ตก แล้วกลับไปพักเร็ว**
 
 <div class="callout">
   <strong>📋 Day 4 — ของที่ลืมง่าย</strong>
   <ul>
-    <li><strong>🚡 กระเช้าวันธรรมดาเปิด 10:00</strong> — ร่างแรกเขียนไว้ 09:30 เลื่อนให้แล้ว · ไปถึงก่อนเปิดได้คิวหัวแถว</li>
-    <li><strong>🎫 ซื้อตั๋วกระเช้าออนไลน์</strong> — และเช็คประกาศปิดซ่อม · ถ้าปิด ใช้บัส 23 จาก Tung Chung ขึ้น Ngong Ping แทน</li>
-    <li><strong>💵 ไทโอ ใช้เงินสด</strong> — ร้านริมทางกับเรือเล็กไม่รับบัตร</li>
-    <li><strong>🚌 บัส 11 ขากลับคิวยาว</strong> — ต่อแถวก่อน 18:00</li>
+    <li><strong>💧 น้ำ 1.5 ลิตร + ขนม</strong> — ซื้อที่ Shau Kei Wan · บน Dragon's Back ไม่มีร้าน</li>
+    <li><strong>🧢 หมวก + กันแดด</strong> — บนสันเขาไม่มีร่มเงา</li>
+    <li><strong>👕 ใส่ DRY-EX ตัวเดียวทั้งวัน</strong> — ผ้าแห้งเร็ว · ลมเย็นบนสันเขาให้ใส่ Blouson ทับ กันเย็นตัวตอนเหงื่อออก</li>
+    <li><strong>🌧️ ฝนช่วงเช้า (พยากรณ์ล่าสุด)</strong> — ฝนหยุดก่อน 08:00 → เดินตามแผน ระวังขั้นหินขาลง · ฝนหยุด ~10:00 → เลื่อนเริ่มเดิน ~11:00 ตัด On Lee · ตกต่อเนื่อง → ข้าม Dragon's Back นั่งรถราง Shau Kei Wan → Kennedy Town แทน</li>
+    <li><strong>🧺 คืนนี้ซักเสื้อ DRY-EX + กางเกง Wide</strong> — แห้งข้ามคืน</li>
   </ul>
 </div>
 
-## Ngong Ping 360
+## Food
 
-กระเช้าข้ามอ่าวขึ้นเขา ~25 นาที — **คือส่วนหนึ่งของวิว** ไม่ใช่แค่ทางขึ้น
-หันหลังให้สนามบิน เห็นเครื่องบินขึ้นลงกับทะเลข้างล่าง
+| มื้อ | ร้าน | หมายเหตุ |
+|---|---|---|
+| เช้า | ร้านชาจานเต็งแถวสถานี Shau Kei Wan | + น้ำ/ขนมจาก 7-Eleven |
+| ว่าง | แผงริมหาด Big Wave Bay | น้ำ ของว่าง |
+| เที่ยง | **On Lee (安利魚蛋粉麵)** Shau Kei Wan | บะหมี่ลูกชิ้นปลา · เปิด 09:00 |
+| เย็น | ร้านแถว Kennedy Town หรือแถวโรงแรม | กินสบาย ๆ หลังเดินเขา |
 
-## พระใหญ่ + วัดโป่วหลิน
+## Shot list
 
-บันได 268 ขั้นถึงองค์พระ · มุมถ่ายดีที่สุดกลับเป็น **ตีนบันได** แหงนขึ้นไป
-เที่ยงกินมังสวิรัติที่โรงอาหารวัด
+**📷 Fuji X100VI**
+- **Dragon's Back** — สันเขาคดเคี้ยวไล่ลงทะเล · คนเดินตัวเล็ก ๆ บนสันให้เห็นสเกล · [ref (Facebook)](https://www.facebook.com/groups/460841417592516/posts/2582280435448593/)
+- **Big Wave Bay** — หาด คลื่น คนเล่นเซิร์ฟ · [ref (Instagram Reel)](https://www.instagram.com/reels/DVEFmNNj7L-/)
+- **สนามบาส Kennedy Town** — ถ่ายลอดช่องรั้วเห็นทะเล (มุมดังจาก IG) · [ref (Instagram)](https://www.instagram.com/p/DczpQegNZ25/)
+- **Sai Wan Swimming Shed** — สะพานไม้ + พระอาทิตย์ตก · ถ้าคนเยอะ ถ่าย silhouette คนบนสะพานเป็นส่วนหนึ่งของภาพ · [ref (Instagram)](https://www.instagram.com/p/DXEQ5EQj78y/)
 
-## ไทโอ
+**🎥 Insta360**
+- Walk Dragon's Back บนสันเขา — มุม 360 เห็นทะเลสองฝั่งพร้อมกัน (ไฮไลต์วิดีโอของทริป)
+- Hyperlapse Island Line ไม่จำเป็น — เก็บแบตไว้ช่วงเย็น
+- Timelapse Sai Wan Swimming Shed ตอนพระอาทิตย์ตก
 
-หมู่บ้านชาวประมงบ้านไม้ค้ำถ่อเหนือน้ำ · นั่ง **เรือเล็ก** ลอดใต้บ้านแล้วออกปากอ่าว
-เหลือเวลาเยอะ เดินช้า ๆ กินไปเรื่อย ๆ แล้วไปรอพระอาทิตย์ตกที่ปลายหมู่บ้าน
+## Outfit
+
+| | ใส่ |
+|---|---|
+| 👕 | **DRY-EX Half-Zip Polo สีขาว** ตัวเดียวทั้งวัน (รูดซิปลงตอนเดินขึ้นเนิน) |
+| 👖 | **Wide สีน้ำตาลเข้ม** |
+| 🧥 | Blouson ดำ — บนสันเขาลมแรง + ตอนรอพระอาทิตย์ตก |
+| 👟 | **ถุงเท้ากีฬาสีดำ** · New Balance |
+| 🎒 | ฮู้ด (เย็นที่ Sai Wan) · หมวก · กันแดด · น้ำ 1.5 ลิตร · ร่มพับ · power bank |

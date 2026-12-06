@@ -7,13 +7,18 @@ interface Props {
     stop: string;
     cost: string;
     transit?: string;
-    mapUrl?: string;
+    mapUrl?: string | string[];
+    refUrl?: string | string[];
   }[];
   lang?: Lang;
 }
 
 const { items, lang = 'en' } = Astro.props;
 const s = t(lang);
+
+// Render **bold** segments in transit notes (plain-text field).
+const refs = (r?: string | string[]) => (r ? (Array.isArray(r) ? r : [r]) : []);
+const bold = (text: string) => text.split('**').map((part, i) => ({ part, strong: i % 2 === 1 }));
 ---
 
 <section class="mx-auto max-w-4xl px-4 mt-12">
@@ -49,18 +54,29 @@ const s = t(lang);
               <div>{item.stop}</div>
               {item.transit && (
                 <div class="font-hand text-sm sm:text-base text-ink-2 mt-1 leading-snug break-words">
-                  → {item.transit}
-                  {item.mapUrl && (
+                  → {bold(item.transit).map(({ part, strong }) => (strong ? <strong>{part}</strong> : part))}
+                  {refs(item.mapUrl).map((url, n, all) => (
                     <a
-                      href={item.mapUrl}
+                      href={url}
                       target="_blank"
                       rel="noopener noreferrer"
                       class="inline-flex items-center gap-0.5 ml-1.5 px-1.5 py-0.5 border-2 border-ink rounded-md bg-sky/20 hover:bg-sky/40 text-ink text-xs sm:text-sm whitespace-nowrap leading-none align-middle"
                       aria-label="Open route in Google Maps"
                     >
-                      🗺️ map
+                      🗺️ map{all.length > 1 ? ` ${n + 1}` : ''}
                     </a>
-                  )}
+                  ))}
+                  {refs(item.refUrl).map((url, n, all) => (
+                    <a
+                      href={url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-0.5 ml-1.5 px-1.5 py-0.5 border-2 border-ink rounded-md bg-cf/10 hover:bg-cf/25 text-ink text-xs sm:text-sm whitespace-nowrap leading-none align-middle"
+                      aria-label="Open reference photo"
+                    >
+                      📷 ref{all.length > 1 ? ` ${n + 1}` : ''}
+                    </a>
+                  ))}
                 </div>
               )}
             </div>
