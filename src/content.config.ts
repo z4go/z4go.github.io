@@ -71,7 +71,8 @@ const days = defineCollection({
             stop: z.string(),
             cost: z.string(),
             transit: z.string().optional(),
-            mapUrl: z.string().url().optional(),
+            mapUrl: z.union([z.string().url(), z.array(z.string().url())]).optional(),
+            refUrl: z.union([z.string().url(), z.array(z.string().url())]).optional(),
           }),
         )
         .default([]),

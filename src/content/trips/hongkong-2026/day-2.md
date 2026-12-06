@@ -24,6 +24,7 @@ timeline:
     cost: "HK$5"
     transit: 🅰️ OASIS AVENUE → TST Pier ~10 นาที → 🅱️ Central Pier 7 · นั่งชั้นบน · แสงเช้าเห็นเกาะชัด
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Star+Ferry+Tsim+Sha+Tsui&destination=Central+Pier+7&travelmode=transit
+    refUrl: https://www.youtube.com/shorts/uPczF673NY0
   - time: "08:35–09:30"
     stop: 🍳 Lan Fong Yuen — Gage Street
     cost: "HK$60"
@@ -43,36 +44,44 @@ timeline:
     cost: "—"
     transit: 🅰️ Tai Cheong → 🅱️ PMQ (Aberdeen St) ~8 นาที · อาคารหอพักตำรวจเก่า ลานกลาง + ทางเดินเชื่อมสองตึก
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tai+Cheong+Bakery+Lyndhurst+Terrace&destination=PMQ+Hong+Kong&travelmode=walking
+    refUrl: https://www.instagram.com/p/DZunf_EPHrB/
   - time: "11:15–12:15"
     stop: 🏛️ Tai Kwun + 🌀 บันไดวน JC Contemporary (ฟรี)
     cost: "—"
     transit: "🅰️ PMQ → 🅱️ 10 Hollywood Rd ~5 นาที · 1. ลานคุกเก่า Prison Yard มุมสมมาตร · 2. **บันไดวนคอนกรีต 4 ชั้นอยู่ในอาคาร JC Contemporary** — เปิด 11:00–19:00 (อังคาร–อาทิตย์) · ⚠️ เวลาจากเว็บรวม เช็ค taikwun.hk ก่อนไป"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=PMQ+Hong+Kong&destination=Tai+Kwun&travelmode=walking
+    refUrl: https://www.instagram.com/p/DWHYOAYk99q/
   - time: "12:15–13:00"
     stop: 🍜 Mak's Noodle / Tsim Chai Kee — Wellington Street
     cost: "HK$70"
     transit: "🅰️ Tai Kwun → 🅱️ Wellington St ~5 นาที · บะหมี่เกี๊ยวกุ้ง · Mak's ชามเล็ก / **Tsim Chai Kee** ถนนเดียวกัน ชามใหญ่กว่า คิวสั้นกว่า"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tai+Kwun&destination=Mak's+Noodle+Wellington+Street&travelmode=walking
-  - time: "13:00–14:30"
+  - time: "13:00–14:00"
     stop: 🖼️ Hollywood Road → ซอยเก่า Tai Ping Shan
     cost: "—"
     transit: "🚶 เดินไปทางตะวันตกตาม Hollywood Road · สตรีทอาร์ต + บันไดตามเนิน · ลงซอย **Tai Ping Shan St / Possession St** บันไดหิน ตึกเก่า เงียบ · ไม่แวะตลาด/วัด"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Mak's+Noodle+Wellington+Street&destination=Tai+Ping+Shan+Street&travelmode=walking
-  - time: "14:30–15:15"
+    refUrl: https://www.instagram.com/p/C6BkheHya_K/
+  - time: "14:00–14:30"
     stop: 🏛️ Central Market — บันได Bauhaus + ทางเชื่อม
     cost: "—"
     transit: "🅰️ Tai Ping Shan → 🅱️ 93 Queen's Rd Central · เดิน ~15 นาที หรือรถรางดิงดิงตาม Des Voeux Rd · อาคารปี 1939 สไตล์ Bauhaus · เปิด 10:00–22:00 · **บันไดใหญ่ terrazzo ด้านใน** + ทางเชื่อมไปฝั่ง Hang Seng"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tai+Ping+Shan+Street&destination=Central+Market+Hong+Kong&travelmode=walking
-  - time: "15:20–16:15"
+  - time: "14:35–15:20"
     stop: 🚌 บัส 15 Exchange Square → The Peak (หรือ Peak Tram ถ้าคิวสั้น)
     cost: "HK$12"
-    transit: "🅰️ Central Market → เดิน ~5 นาทีไป **Central (Exchange Square) Bus Terminus** (ใต้ Exchange Square ติด IFC) → 🅱️ **The Peak Galleria / Peak Tower** (ป้ายปลายทาง) · หาป้าย **Citybus 15** ปลายทาง The Peak · วันเสาร์คิว Peak Tram ยาว → ขาขึ้นใช้บัส · **นั่งชั้นบนฝั่งซ้าย** ทางคดเคี้ยวเห็นเมือง ~40 นาที · ลิงก์แผนที่ = ทางเดินไปท่ารถ (บนรถดูตำแหน่งสดใน Google Maps) · 🚋 **ทางเลือก: ถ้าคิว Peak Tram สั้น (<20 นาที)** เดินจาก Central Market ไป Lower Terminus (Garden Road) ~12 นาทีแล้วดูคิวก่อน · ขึ้น-ลงด้วย Tram ทั้งคู่ ซื้อ**ตั๋วไปกลับ HK$116** ที่เคาน์เตอร์ ถูกกว่าแตะ Octopus 2 เที่ยว (HK$164) · คิวยาว → เดินไปท่ารถ Exchange Square ~15 นาที ขึ้นบัส 15 · ต้องถึง Peak ไม่เกิน ~16:45"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Central+Market+Hong+Kong&destination=Central+(Exchange+Square)+Bus+Terminus&travelmode=walking
-  - time: "16:15–18:30"
-    stop: 🌇 Lugard Road — sunset → ไฟเมือง
+    transit: "🅰️ Central Market → เดิน ~5 นาทีไป **Central (Exchange Square) Bus Terminus** (ใต้ Exchange Square ติด IFC) → 🅱️ **The Peak Galleria / Peak Tower** (ป้ายปลายทาง) · หาป้าย **Citybus 15** ปลายทาง The Peak · วันเสาร์คิว Peak Tram ยาว → ขาขึ้นใช้บัส · **นั่งชั้นบนฝั่งซ้าย** ทางคดเคี้ยวเห็นเมือง ~40 นาที · ลิงก์แผนที่ = ทางเดินไปท่ารถ (บนรถดูตำแหน่งสดใน Google Maps) · 🚋 **ทางเลือก: ถ้าคิว Peak Tram สั้น (<20 นาที)** เดินจาก Central Market ไป Lower Terminus (Garden Road) ~12 นาทีแล้วดูคิวก่อน · ขึ้น-ลงด้วย Tram ทั้งคู่ ซื้อ**ตั๋วไปกลับ HK$116** ที่เคาน์เตอร์ ถูกกว่าแตะ Octopus 2 เที่ยว (HK$164) · คิวยาว → เดินไปท่ารถ Exchange Square ~15 นาที ขึ้นบัส 15 · ถึง Peak ~15:20 · คิวยาวมากก็ยังทันแสงเย็น · 🗺️ map 1 = Central Market → Peak Tram (Garden Road) · map 2 = Peak Tram → ท่ารถบัส 15 Exchange Square"
+    mapUrl:
+      - https://www.google.com/maps/dir/?api=1&origin=Central+Market+Hong+Kong&destination=22.2777,114.1596&travelmode=walking
+      - https://www.google.com/maps/dir/?api=1&origin=22.2777,114.1596&destination=Central+(Exchange+Square)+Bus+Terminus&travelmode=walking
+  - time: "15:20–18:30"
+    stop: 🌇 Peak Circle Walk (Harlech → Lugard) — sunset → ไฟเมือง
     cost: "—"
-    transit: "🅰️ Peak Tower → 🅱️ Lugard Road Lookout (盧吉道觀景台) · ออกจาก Peak Tower เลี้ยวเข้า Lugard Road (ทางเรียบเลียบเขา ตามป้าย Lugard Road) ~15–20 นาที · จับที่ริมราวก่อน 17:15 · พระอาทิตย์ตก ~17:43 · อยู่จนไฟเมืองเปิดเต็ม ~18:15 · ไม่ต้องเข้า Sky Terrace 428"
+    transit: "🚶 **เดินรอบเขา ~3.5 กม. ทางเรียบ** · 1. ลงบัส/Tram ที่ Peak Tower → เดินเข้า **Harlech Road** ก่อน (ฝั่งป่า ร่มเงา เห็นทะเลฝั่งใต้) · 2. ต่อเข้า **Lugard Road** → ถึงจุดชมวิว **Lugard Road Lookout (盧吉道觀景台)** — เดินช้า ๆ แวะถ่ายรูปตลอดทาง ~1–1.5 ชม. ถึงจุดชมวิว ~16:30 ทันแสงทองบ่ายแก่ · 3. จับที่ริมราว พระอาทิตย์ตก ~17:43 → อยู่จนไฟเมืองเปิดเต็ม ~18:15 · 4. เดินต่อ Lugard Rd กลับ Peak Tower ~15 นาที (มีไฟทาง) · ไม่ต้องเข้า Sky Terrace 428"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2713,114.1500&destination=22.2782,114.1468&travelmode=walking
+    refUrl:
+      - https://www.instagram.com/p/Ddl0iaqhS72/
+      - https://www.instagram.com/p/Dd9GImFpQP-/
   - time: "18:30–19:00"
     stop: 🚋 Peak Tram ขาลง → Central
     cost: "HK$82"
@@ -88,6 +97,7 @@ timeline:
     cost: "HK$5"
     transit: "🚶 Wan Chai → เดินเลียบริมน้ำ ~15 นาที → **Tamar Park** สนามหญ้าริมอ่าว มองวิวเกาลูนเปิดไฟ · เดินต่อ Central Pier 7 ~10 นาที · Star Ferry ขากลับนั่งฝั่งขวา"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tamar+Park&destination=Central+Pier+7&travelmode=walking
+    refUrl: https://www.instagram.com/reels/DPgZnwQCNXt/
 coords:
   - label: Star Ferry — Central Pier 7
     lat: 22.2870
@@ -158,7 +168,7 @@ tags: [hongkong2026, central, lanfongyuen, midlevels, taikwun, hollywoodroad, ta
     <li><strong>🛗 บันไดเลื่อน Mid-Levels ก่อน 10:00 เลื่อนลง</strong> — กินเช้า + เดิน SoHo ก่อน</li>
     <li><strong>🌀 บันไดวน Tai Kwun เปิด 11:00</strong> — เลยเดิน PMQ ก่อน</li>
     <li><strong>🚌 ขาขึ้น Peak ใช้บัส 15</strong> — เสาร์คิว Peak Tram ยาว · ขาลงค่อยนั่ง Tram</li>
-    <li><strong>🌇 อยู่บน Lugard ก่อน 17:15</strong> — ริมราวเต็มเร็วตอนเย็นวันเสาร์</li>
+    <li><strong>🌇 ขึ้น Peak ~15:20 · ถึงจุดชมวิว ~16:30</strong> — ได้ทั้งแสงทอง พระอาทิตย์ตก และไฟเมือง · ริมราวเต็มเร็วตอนเย็นวันเสาร์</li>
     <li><strong>🧥 Blouson + HEATTECH ใส่ตอนบน Peak</strong> — หลังพระอาทิตย์ตกลมแรงและเย็นลงเร็ว</li>
     <li><strong>🔀 สลับวันได้</strong> — ถ้าวันนี้ฟ้าหลัว/ฝน สลับกับ Day 3 หรือ Day 4 (Peak ต้องการฟ้าใสที่สุด)</li>
   </ul>
@@ -179,17 +189,17 @@ tags: [hongkong2026, central, lanfongyuen, midlevels, taikwun, hollywoodroad, ta
 
 | # | จุด | 📷 X100VI | 🎥 Insta360 |
 |---|---|---|---|
-| 1 | ⛴️ Star Ferry เช้า | หัวเรือ เชือก ม้านั่งไม้ + ตึกฝั่งเกาะ · f/5.6 · Classic Chrome | วางที่ราวเรือตอนข้ามอ่าว |
+| 1 | ⛴️ Star Ferry เช้า | หัวเรือ เชือก ม้านั่งไม้ + ตึกฝั่งเกาะ · f/5.6 · Classic Chrome · [ref (YouTube)](https://www.youtube.com/shorts/uPczF673NY0) | วางที่ราวเรือตอนข้ามอ่าว |
 | 2 | 🛗 Mid-Levels Escalator ⭐ | มุมไล่ระดับขึ้นเนิน คนยืนเรียง ตรอกสองข้าง | ⭐ POV บันไดเลื่อนยาว ๆ |
-| 3 | 🎨 PMQ | ทางเดินเชื่อมสองตึก · มุมสมมาตรลานกลาง | — |
-| 4 | 🌀 Tai Kwun spiral stairs ⭐ | ชั้นล่างแหงนขึ้น / ชั้นบนมองลง ได้วงก้นหอย · 23mm เต็มเลนส์ · f/4 | หมุนกล้องกลางบันได |
+| 3 | 🎨 PMQ | ทางเดินเชื่อมสองตึก · มุมสมมาตรลานกลาง · [ref (Instagram)](https://www.instagram.com/p/DZunf_EPHrB/) | — |
+| 4 | 🌀 Tai Kwun spiral stairs ⭐ | ชั้นล่างแหงนขึ้น / ชั้นบนมองลง ได้วงก้นหอย · 23mm เต็มเลนส์ · f/4 · [ref (Instagram)](https://www.instagram.com/p/DWHYOAYk99q/) | หมุนกล้องกลางบันได |
 | 5 | 🏛️ Prison Yard | ตึกอิฐเก่าแบบสมมาตร | — |
-| 6 | 🖼️ Hollywood Rd / Tai Ping Shan | สตรีทอาร์ต · บันไดหิน · ตึกเก่าแสงบ่ายด้านข้าง | เดินลงบันไดหิน |
+| 6 | 🖼️ Hollywood Rd / Tai Ping Shan | สตรีทอาร์ต · บันไดหิน · ตึกเก่าแสงบ่ายด้านข้าง · [ref (Instagram)](https://www.instagram.com/p/C6BkheHya_K/) | เดินลงบันไดหิน |
 | 7 | 🏛️ Central Market | บันได terrazzo มองจากด้านบน · เส้นโค้ง Bauhaus | — |
 | 8 | 🚌 บัส 15 | ผ่านกระจกหน้าชั้นบนตอนรถเลี้ยวโค้ง | Hyperlapse ขาขึ้นเขา |
-| 9 | 🌇 Lugard Road ⭐ | golden → blue hour → ไฟเมือง · พิงราว ใช้ IBIS · −0.7 EV · Classic Chrome → Classic Neg | ⭐ Timelapse ฟ้าส้มจนไฟเปิด (วางบนราว) |
+| 9 | 🌇 Lugard Road ⭐ | golden → blue hour → ไฟเมือง · พิงราว ใช้ IBIS · −0.7 EV · Classic Chrome → Classic Neg · [ref 1](https://www.instagram.com/p/Ddl0iaqhS72/) · [ref 2](https://www.instagram.com/p/Dd9GImFpQP-/) | ⭐ Timelapse ฟ้าส้มจนไฟเปิด (วางบนราว) |
 | 10 | 🚋 Peak Tram ขาลง | รางชันมองลงเมือง | วิดีโอขาลง |
-| 11 | 🌃 Tamar / Star Ferry กลางคืน | ไฟเกาลูนสะท้อนน้ำ · ISO 1600 | — |
+| 11 | 🌃 Tamar / Star Ferry กลางคืน | ไฟเกาลูนสะท้อนน้ำ · ISO 1600 · [ref (Instagram Reel)](https://www.instagram.com/reels/DPgZnwQCNXt/) | — |
 
 ### Reference photos
 
@@ -205,7 +215,7 @@ tags: [hongkong2026, central, lanfongyuen, midlevels, taikwun, hollywoodroad, ta
 ![Mid-Levels Escalator](../../../assets/hongkong-2026/day-2/ref-escalator.jpg)
 <small>📷 Ref: [LN9267](https://commons.wikimedia.org/wiki/File:Central-Mid-Levels_Escalator_and_Walkway_System_15-07-2015(2).jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · Wikimedia Commons (ย่อขนาด)</small>
 
-**4. 🌀 Tai Kwun spiral stairs ⭐** — ไม่มีรูปฟรีลิขสิทธิ์ · ดูมุม: [Google Images](https://www.google.com/search?tbm=isch&q=Tai+Kwun+JC+Contemporary+spiral+staircase)
+**4. 🌀 Tai Kwun spiral stairs ⭐** — ไม่มีรูปฟรีลิขสิทธิ์ · มุมที่ชอบ: [Instagram](https://www.instagram.com/p/DWHYOAYk99q/) · ดูมุมเพิ่ม: [Google Images](https://www.google.com/search?tbm=isch&q=Tai+Kwun+JC+Contemporary+spiral+staircase)
 
 **5. 🏛️ Tai Kwun — ลานกลาง**
 

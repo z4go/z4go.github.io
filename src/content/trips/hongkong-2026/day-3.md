@@ -1,10 +1,10 @@
 ---
 day: 3
-title: Tram · Monster Building · Quarry Bay · Temple St Night
+title: Tram · Monster Building · West Kowloon by Day · Temple St Night
 date: 2026-12-13
-location: Admiralty → Tai Koo → Quarry Bay → Tsim Sha Tsui → Jordan → Mong Kok
+location: Admiralty → Tai Koo → Quarry Bay → West Kowloon → Jordan → Mong Kok
 weather: 🌦️ Light rain in the morning · 19–24°C (AccuWeather, long-range)
-summary: วันอาทิตย์เริ่มสายหลังฝนเช้า · นั่งรถรางดิงดิงชั้นบนยาว ๆ จาก Admiralty ไป Tai Koo กินโจ๊กกับบะหมี่ ถ่ายบันไดแดง Tai Koo กับ Monster Building แล้วนั่งพักริมอ่าว Quarry Bay Park · บ่ายกลับโรงแรมพักขาก่อนวันเดินเขา · เย็นเดินเล่นริมอ่าว TST ช่วง blue hour · ค่ำกินข้าวหม้อดิน Temple Street แล้วถ่ายป้ายไฟนีออนที่ Mong Kok — ไม่ต้องนั่งบัสเลยทั้งวัน
+summary: วันอาทิตย์เริ่มสายหลังฝนเช้า · นั่งรถรางดิงดิงชั้นบนยาว ๆ จาก Admiralty ไป Tai Koo กินโจ๊กกับบะหมี่ ถ่ายบันไดแดง Tai Koo กับ Monster Building แวะริมอ่าว Quarry Bay Park · บ่ายข้ามไป West Kowloon ขึ้น M+ Roof Garden ตอนกลางวัน แล้วนั่งสนามหญ้า Art Park รอพระอาทิตย์ตกอีกรอบ · ค่ำเดินไปกินข้าวหม้อดิน Temple Street แล้วถ่ายป้ายไฟนีออนที่ Mong Kok
 status: todo
 hero: ../../../assets/hongkong-2026/day-3/hero.jpg
 heroAlt: ลานกลาง Monster Building ที่ Quarry Bay มองขึ้นเห็นห้องพักซ้อนกัน
@@ -23,46 +23,65 @@ timeline:
     cost: "HK$10"
     transit: 🚶 เดิน ~3 นาทีไป MTR TST · Tsuen Wan Line → Admiralty 1 สถานี · ออกไปถนน Queensway หาป้ายรถรางทิศตะวันออก (ปลายทาง Shau Kei Wan / North Point)
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&destination=22.2784,114.1650&travelmode=transit
-  - time: "11:45–12:35"
+  - time: "11:45–12:05"
+    stop: 🌳 Tamar Park — กลางวัน
+    cost: "—"
+    transit: "🚶 MTR Admiralty → เดิน ~5–10 นาทีไปสวนริมอ่าว (ติด Central Government Offices) · วิวเกาลูนตอนกลางวัน — มุมเดียวกับ Day 2 ตอนค่ำ เอาไว้เทียบกัน · แล้วเดินกลับไปขึ้นรถรางที่ Queensway"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2784,114.1650&destination=22.2810,114.1655&travelmode=walking
+    refUrl: https://www.instagram.com/reels/DPgZnwQCNXt/
+  - time: "12:05–12:55"
     stop: 🚋 รถรางดิงดิง Admiralty → Tai Koo
     cost: "HK$3"
-    transit: "🚋 ขึ้นสายที่ไปทาง Shau Kei Wan · **ชั้นบนแถวหน้า** · ผ่าน Wan Chai → Causeway Bay → North Point → Quarry Bay ~50 นาที · แตะ Octopus ตอนลงประตูหน้า · ลงแถว King's Road / Tai Koo"
+    transit: "🚋 **รถรางสองชั้น Hong Kong Tramways (Ding Ding)** — ไม่ใช่ Peak Tram · ป้ายรถรางกลางถนน Queensway หน้า Pacific Place · ขึ้นคันที่หน้าป้ายเขียน **Shau Kei Wan** (อย่าขึ้นคันที่ไป Happy Valley หรือ North Point — ไม่ถึง Tai Koo) · **ขึ้นประตูหลัง ลงประตูหน้า** · **ชั้นบนแถวหน้า** · ผ่าน Wan Chai → Causeway Bay → North Point → Quarry Bay ~50 นาที · แตะ Octopus ตอนลงประตูหน้า · ลงแถว King's Road / Tai Koo"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2784,114.1650&destination=22.2851,114.2165&travelmode=transit
-  - time: "12:45–13:30"
+    refUrl:
+      - https://www.instagram.com/p/DYXIJTjg6Ro/
+      - https://www.instagram.com/p/DedVk4Bzrdo/
+  - time: "13:00–13:45"
     stop: 🍜 Lunch — Congee and Noodle Shop (Kerry Centre)
     cost: "HK$60"
     transit: "🅰️ ป้ายรถราง King's Road → 🅱️ Shop 2A, 2F, Kerry Centre, 683 King's Road · โจ๊ก + บะหมี่ ร้านราคาประหยัดที่ Michelin แนะนำ · อิ่มแต่เบา · ⚠️ ยังไม่ได้เช็คว่าเปิดวันอาทิตย์ไหม — ปิด → ร้านชาจานเต็งแถว King's Road / Tai Koo"
     mapUrl: https://www.google.com/maps/search/?api=1&query=Congee+and+Noodle+Shop+Kerry+Centre+683+King's+Road+Quarry+Bay
-  - time: "13:30–13:45"
+  - time: "13:45–14:00"
     stop: 🔴 Tai Koo Exit B — บันไดแดง + ถนนตึกเก่า
     cost: "—"
     transit: 📸 มุมบันไดสีแดงทางออก B · ขึ้นถนนใหญ่ King's Road ถ่ายตึกอพาร์ตเมนต์เก่ามีต้นไม้กับรถรางวิ่งผ่าน · เดินไป Quarry Bay ~10 นาที
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2851,114.2165&destination=22.2840,114.2123&travelmode=walking
-  - time: "13:45–14:45"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tai+Koo+Station&destination=Monster+Building+(Yick+Cheong+Building)+1028+King's+Road+Quarry+Bay&travelmode=walking
+  - time: "14:00–14:30"
     stop: 🏢 Monster Building (Yick Cheong / Yick Fat)
     cost: "HK$70"
-    transit: "📸 ลานกลางตึก แหงนขึ้นเห็นห้องพักซ้อนกันทุกด้าน · **ห้ามขาตั้ง ห้ามโดรน** เป็นที่พักอาศัยจริง พูดเบา ๆ · วันอาทิตย์คนต่อคิวถ่าย — รอจังหวะ"
-    mapUrl: https://www.google.com/maps/search/?api=1&query=22.2840,114.2123
-  - time: "14:45–15:30"
+    transit: "📍 กลุ่มตึก 5 หลัง (Yick Cheong · Yick Fat · Montane · Oceanic · Fook Cheong) เลขที่ 1028–1056 King's Road · **ทางเข้าลานกลางอยู่ฝั่ง King's Road** เดินลอดทางเดินชั้นล่างระหว่างร้านค้าเข้าไป · 📸 ลานกลางตึก แหงนขึ้นเห็นห้องพักซ้อนกันทุกด้าน · **ห้ามขาตั้ง ห้ามโดรน** เป็นที่พักอาศัยจริง พูดเบา ๆ · วันอาทิตย์คนต่อคิวถ่าย — รอจังหวะ"
+    mapUrl: https://www.google.com/maps/search/?api=1&query=Monster+Building+(Yick+Cheong+Building)+1028+King's+Road+Quarry+Bay
+    refUrl: https://www.instagram.com/p/CwZoX5TPZEw/
+  - time: "14:30–15:00"
     stop: 🌊 Quarry Bay Park — ทางเดินริมอ่าว
     cost: "—"
     transit: "🌊 เดินจาก Monster Building ~10 นาที · ทางเดินริมอ่าว มองข้ามน้ำไปเกาลูนฝั่งตะวันออก (Kai Tak / Kwun Tong) · นั่งพักก่อนไปต่อ · ⚠️ ยังไม่ได้เช็คเวลาเปิด"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2840,114.2123&destination=22.2886,114.2156&travelmode=walking
-  - time: "15:30–17:00"
-    stop: 🏨 กลับโรงแรมพัก
-    cost: "HK$12"
-    transit: "🅰️ Quarry Bay → 🅱️ Tsim Sha Tsui · Island Line → Admiralty · เปลี่ยน Tsuen Wan Line → TST ~25 นาที · พักขา ชาร์จแบตกล้อง โอนไฟล์ · เตรียมเป้สำหรับวันเดินเขาพรุ่งนี้"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Quarry+Bay+Station&destination=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&travelmode=transit
-  - time: "17:00–18:30"
-    stop: 🌆 TST waterfront — blue hour (ใกล้โรงแรม)
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Monster+Building+(Yick+Cheong+Building)+1028+King's+Road+Quarry+Bay&destination=22.2886,114.2156&travelmode=walking
+    refUrl: https://www.instagram.com/reels/DcvkDQSpdwC/
+  - time: "15:00–15:35"
+    stop: MTR Quarry Bay → Kowloon Station → M+
+    cost: "HK$15"
+    transit: "🅰️ Quarry Bay → 🅱️ M+ · 1. Island Line → Central · เดินเชื่อมไป **Hong Kong Station** · 2. **Tung Chung Line** 1 สถานี → **Kowloon** · 3. เดินไป M+ ~10–15 นาที (ตามป้าย WestK / M+) · ~35 นาที"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Quarry+Bay+Station&destination=22.3010,114.1591&travelmode=transit
+  - time: "15:35–16:45"
+    stop: 🌃 M+ Roof Garden — กลางวัน (ฟรี)
     cost: "—"
-    transit: "🚶 เดินลงริมอ่าว ~10 นาที · Avenue of Stars / หอนาฬิกา · พระอาทิตย์ตก ~17:43 แล้ว blue hour · ไม่ต้องรีบ เดินเล่นตามสบาย"
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&destination=Avenue+of+Stars+Hong+Kong&travelmode=walking
-  - time: "18:30–18:45"
-    stop: MTR Tsim Sha Tsui → Jordan
-    cost: "HK$5"
-    transit: 🚇 Tsuen Wan Line 1 สถานี → Jordan · เดินไป Temple St ~5–10 นาที
-    mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tsim+Sha+Tsui+Station&destination=22.3085,114.1705&travelmode=transit
+    transit: "🌤️ อาทิตย์ M+ เปิด 10:00–18:00 · Roof Garden **ชั้น 3** — ลิฟต์ฝั่ง Art Park Entrance หรือบันไดเลื่อนกลางแจ้งจากทางเดินริมน้ำ · แสงบ่ายเห็นอ่าว + ตึกฝั่งเกาะชัด · มุมเดียวกับ Day 1 แต่เป็นกลางวัน"
+    mapUrl: https://www.google.com/maps/search/?api=1&query=22.3010,114.1591
+    refUrl: https://www.instagram.com/p/DABQ8P3POCV/
+  - time: "16:45–18:00"
+    stop: 🌿 West Kowloon Art Park — กลางวัน → sunset
+    cost: "—"
+    transit: "🌿 นั่งสนามหญ้า ดูคนปิกนิก จูงหมา · พระอาทิตย์ตก ~17:43 อีกรอบ (รอบชดเชยถ้า Day 1 ฝนตก) · Blouson ใส่ตอนลมเย็นริมน้ำ"
+    mapUrl: https://www.google.com/maps/search/?api=1&query=West+Kowloon+Art+Park
+    refUrl: https://www.instagram.com/reels/DfZiOVMzVR7/
+  - time: "18:00–18:45"
+    stop: 🚶 West Kowloon → Jordan (Temple St)
+    cost: "—"
+    transit: "🚶 เดินตาม Austin Rd West → Jordan ~20–25 นาที (ทางตรงที่สุด) · เหนื่อย → แท็กซี่ ~HK$40 เงินสด"
+    mapUrl: https://www.google.com/maps/dir/?api=1&origin=West+Kowloon+Art+Park&destination=22.3085,114.1705&travelmode=walking
+    refUrl: https://www.instagram.com/p/C4p9326SelW/
   - time: "18:45–20:00"
     stop: 🏮 Temple Street — claypot rice
     cost: "HK$120"
@@ -82,15 +101,24 @@ coords:
   - label: Admiralty Station (tram stop)
     lat: 22.2784
     lng: 114.1650
+  - label: Tamar Park
+    lat: 22.2810
+    lng: 114.1655
   - label: Tai Koo Station
     lat: 22.2851
     lng: 114.2165
-  - label: Monster Building
-    lat: 22.284
+  - label: Monster Building (courtyard)
+    lat: 22.2842
     lng: 114.2123
   - label: Quarry Bay Park
     lat: 22.2886
     lng: 114.2156
+  - label: M+ Roof Garden
+    lat: 22.3010
+    lng: 114.1591
+  - label: West Kowloon Art Park
+    lat: 22.3015
+    lng: 114.1570
   - label: Hing Kee Claypot Rice (Temple St)
     lat: 22.3085
     lng: 114.1705
@@ -104,17 +132,19 @@ references:
   - title: Temple Street claypot rice guide
     url: https://www.temple-street-night-market.hk/temple-street-clay-pot-rice-complete-guide
     icon: 🏮
-tags: [hongkong2026, tram, taikoo, monsterbuilding, quarrybay, bluehour, templestreet, claypot, mongkok, neon]
+tags: [hongkong2026, tram, taikoo, monsterbuilding, quarrybay, westkowloon, mplus, templestreet, claypot, mongkok, neon]
 ---
 
-วันในเมืองเต็มวัน — **รถราง → ตึก → ริมอ่าว → พักที่โรงแรม → ไฟนีออน** ไม่ต้องนั่งบัสเลย
+วันในเมืองเต็มวัน — **รถราง → ตึก → ริมอ่าว → West Kowloon กลางวัน → ไฟนีออน** ไม่ต้องนั่งบัสเลย
 
 <div class="callout">
   <strong>📋 Day 3 — ของที่ลืมง่าย</strong>
   <ul>
     <li><strong>🌧️ ฝนเช้าไม่เป็นไร</strong> — ออกจากโรงแรม ~11:20</li>
+    <li><strong>☀️ ถ้าเช้าไม่มีฝน → ออก ~09:30</strong> — เลื่อนทุกอย่างเร็วขึ้น ~1.5 ชม. · ถึง Monster Building ~11:30 ก่อนคนเยอะ · ได้เวลาเหลือช่วงบ่าย → กลับโรงแรมพัก 1 ชม. แล้วค่อยเดินไป West Kowloon (~25 นาที) ให้ถึง M+ ก่อน 16:00</li>
     <li><strong>🏢 Monster Building ห้ามขาตั้ง/โดรน</strong> — คนอยู่จริง ถ่ายเสร็จแล้วไป</li>
-    <li><strong>😴 บ่ายกลับโรงแรมพัก</strong> — พรุ่งนี้ตื่นเช้าเดินเขา · ชาร์จแบต + เตรียมเป้</li>
+    <li><strong>🎒 คืนนี้จัดเป้วันเดินเขาก่อนนอน</strong> — กลับถึงโรงแรม ~21:00 · ชาร์จแบตทุกก้อน · พรุ่งนี้ออก 07:05</li>
+    <li><strong>🌃 M+ ปิด 18:00 วันอาทิตย์</strong> — ขึ้น Roof Garden ก่อน 17:30</li>
     <li><strong>🏮 Hing Kee คิวยาวหัวค่ำ + เงินสด</strong> — เช็คเวลาเปิด IG @hingkeehk · เหนื่อย → ข้าม Mong Kok กลับโรงแรมเลย</li>
   </ul>
 </div>
@@ -131,11 +161,13 @@ tags: [hongkong2026, tram, taikoo, monsterbuilding, quarrybay, bluehour, temples
 ## Shot list
 
 **📷 Fuji X100VI**
-- **รถรางชั้นบน** — ถ่ายผ่านกระจกหน้า เห็นป้ายร้านกับรถรางคันหน้า
+- **รถรางชั้นบน** — ถ่ายผ่านกระจกหน้า เห็นป้ายร้านกับรถรางคันหน้า · [ref 1](https://www.instagram.com/p/DYXIJTjg6Ro/) · [ref 2](https://www.instagram.com/p/DedVk4Bzrdo/)
 - **Tai Koo Exit B** — บันไดแดง · ถนนตึกเก่ามีรถรางวิ่งผ่าน (รอจังหวะรถรางเข้าเฟรม)
-- **Monster Building** — แหงนขึ้นตรงกลางลาน ห้องซ้อนกันเต็มเฟรม · แนวตั้ง
-- **Quarry Bay Park** — ทางเดินริมอ่าว ตึกฝั่งเกาลูน
-- **TST waterfront blue hour** — หอนาฬิกา + เส้นขอบฟ้าฝั่งเกาะ (มุมต่างจาก Day 1)
+- **Monster Building** — แหงนขึ้นตรงกลางลาน ห้องซ้อนกันเต็มเฟรม · แนวตั้ง · [ref (Instagram)](https://www.instagram.com/p/CwZoX5TPZEw/)
+- **Tamar Park กลางวัน** — วิวเกาลูนมุมเดียวกับ Day 2 ตอนค่ำ · [ref (Instagram Reel)](https://www.instagram.com/reels/DPgZnwQCNXt/)
+- **Quarry Bay Park** — ทางเดินริมอ่าว ตึกฝั่งเกาลูน · [ref (Instagram Reel)](https://www.instagram.com/reels/DcvkDQSpdwC/)
+- **M+ Roof Garden กลางวัน** — อ่าว + ตึกฝั่งเกาะ แสงบ่าย · เทียบกับรูป blue hour Day 1
+- **West Kowloon Art Park** — สนามหญ้า คนปิกนิก → silhouette พระอาทิตย์ตก
 - **Mong Kok** — ป้ายไฟ + รถแท็กซี่ · shutter ช้าแบบ panning · ND ในตัว
 
 **🎥 Insta360**
@@ -149,6 +181,6 @@ tags: [hongkong2026, tram, taikoo, monsterbuilding, quarrybay, bluehour, temples
 |---|---|
 | 👕 | เสื้อยืด + เชิ้ตแขนสั้นเปิดกระดุม |
 | 👖 | **Wide สีน้ำตาลเข้ม** (ถ้าเปียกฝนเช้าก็แห้งเร็ว) |
-| 🧥 | Blouson ดำ — ใส่ตอนเย็นริมอ่าว TST |
+| 🧥 | Blouson ดำ — ใส่ตอนเย็นริมน้ำ West Kowloon |
 | 👟 | ถุงเท้าธรรมดา · New Balance |
 | 🎒 | ร่มพับ · power bank |

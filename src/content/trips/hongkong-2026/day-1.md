@@ -47,11 +47,15 @@ timeline:
     cost: "HK$10"
     transit: "🅰️ Tsim Sha Tsui → 🅱️ Choi Hung · 1. Tsuen Wan Line → Prince Edward · 2. เปลี่ยน Kwun Tong Line → Choi Hung ~25 นาที · 3. ลานจอดรถดาดฟ้า (สนามบาส) ถ่ายแล้วไปต่อ ~15 นาที · เป็นที่พักอาศัย พูดเบา ๆ"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Tsim+Sha+Tsui+Station&destination=Choi+Hung+Estate&travelmode=transit
+    refUrl: https://www.instagram.com/p/Cohik58PVLp/
   - time: "14:55–15:50"
     stop: ⛰️ 平山 Ping Shan — วิวตึกสูง Kowloon Bay
     cost: "—"
     transit: "🥾 เนินในเมือง ~188 ม. · 1. จาก Choi Hung เดินขึ้นไปทาง Choi Wan Estate · 2. ขึ้นบันไดข้าง Choi Hing Road อ้อมเขตก่อสร้างไปท้าย Choi Wing Lane · 3. บันไดยาวขึ้นยอด · 4. ลงฝั่ง **Jordan Valley Playground** · ⚠️ เส้นทางมาจากบล็อก — เช็ค Google Maps หน้างาน · 🌧️ **ถ้าฝนตก บันไดลื่น → ตัดจุดนี้**"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Choi+Hung+Station&destination=Ping+Shan+Kowloon+Bay&travelmode=walking
+    refUrl:
+      - https://www.facebook.com/rceexandrahrain/posts/if-youre-looking-for-a-short-hike-with-dramatic-urban-contrast-ping-shan-is-a-hi/1505789904945588/
+      - https://www.facebook.com/reel/2609715209476469/
   - time: "15:50–16:15"
     stop: 🧺 Jordan Valley Park
     cost: "—"
@@ -62,6 +66,7 @@ timeline:
     cost: "—"
     transit: "📸 ลานจอดรถบนอาคาร 70 Chun Wah Road · กำแพงโค้งสีฟ้า เส้นสาย geometric · ติด Jordan Valley · 😴 **เหนื่อย → ตัดจุดนี้ก่อน**"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Jordan+Valley+Park&destination=Lok+Wah+South+Estate&travelmode=walking
+    refUrl: https://www.tiewjourney.com/post/lok-wah-estate-hong-kong
   - time: "16:35–17:25"
     stop: MTR Ngau Tau Kok → Yau Ma Tei → แท็กซี่ West Kowloon
     cost: "HK$12"
@@ -72,21 +77,25 @@ timeline:
     cost: "—"
     transit: "🌅 เปิด 06:00–23:00 ฟรี · สนามหญ้าริมอ่าว หันทิศตะวันตก · พระอาทิตย์ตก ~17:42 · คนท้องถิ่นจูงหมา ปิกนิก · มองข้ามไปเห็นเส้นขอบฟ้าฝั่งเกาะ"
     mapUrl: https://www.google.com/maps/search/?api=1&query=West+Kowloon+Art+Park
+    refUrl: https://www.instagram.com/reels/DfZiOVMzVR7/
   - time: "18:15–18:45"
     stop: 🌃 M+ Roof Garden (ฟรี)
     cost: "—"
-    transit: "🌆 ศุกร์ M+ เปิดถึง 22:00 · Roof Garden เข้าฟรี ไม่ต้องซื้อตั๋วพิพิธภัณฑ์ · blue hour มุมสูง ไฟตึกฝั่งเกาะเริ่มเปิด · ⚠️ อาจปิดถ้าฝนตก/มีงาน → ดูจากสนามหญ้าต่อแทน"
+    transit: "🌆 Roof Garden อยู่ **ชั้น 3** · ขึ้นได้ 2 ทาง: (1) **ลิฟต์ฝั่งทางเข้า Art Park** (Art Park Entrance) · (2) **บันไดเลื่อนกลางแจ้งยาว** จากทางเดินริมน้ำขึ้นไปถึงสวนบนดาดฟ้า · เข้าฟรี ไม่ต้องซื้อตั๋ว · ศุกร์ M+ เปิดถึง 22:00 · blue hour มุมสูง ไฟตึกฝั่งเกาะเริ่มเปิด · ⚠️ อาจปิดถ้าฝนตก/มีงาน → ดูจากสนามหญ้าต่อแทน"
     mapUrl: https://www.google.com/maps/search/?api=1&query=M%2B+Roof+Garden+West+Kowloon
+    refUrl: https://www.instagram.com/p/DABQ8P3POCV/
   - time: "18:45–19:30"
     stop: 🔺 Cultural Centre · Avenue of Stars
     cost: "—"
     transit: "🚶 เดินเลียบน้ำจาก West Kowloon → Harbour City → หอนาฬิกา ~25 นาที · ถ่าย **โถงทางเดินสามเหลี่ยม Cultural Centre** + อุโมงค์ทางลอดแถวนั้น · ⚠️ Symphony of Lights ยุติแล้ว (18 พ.ย. 2026) — ตึกยังเปิดไฟตามปกติ"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=West+Kowloon+Art+Park&destination=Hong+Kong+Cultural+Centre&travelmode=walking
+    refUrl: https://www.facebook.com/eat.trip.aroundme/posts/%E0%B8%A1%E0%B8%B2%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-hong-kong-cultural-centre-%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%AE%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%99%E0%B8%AE%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%87-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B8%B2/1147722097356317/
   - time: "19:30–21:00"
     stop: 🏙️ K11 Musea + WinterFest → dinner → check-in
     cost: "HK$130"
     transit: "🍽️ K11 Musea โถงกลางใหญ่ · ไฟ WinterFest แถว TST (จัด 18 พ.ย.–5 ม.ค.) · มื้อเย็นในห้าง Harbour City / K11 · ขนมไข่ **Mammy Pancake** · เดินกลับโรงแรม รับกระเป๋า เช็คอิน · ชาร์จแบต X100VI + Insta360 · ดึง SD card สำรอง"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=K11+Musea&destination=OASIS+AVENUE+GDH+Hotel+Tsim+Sha+Tsui&travelmode=walking
+    refUrl: https://travel.trueid.net/detail/EXnrEm5bxbkX
 coords:
   - label: Hong Kong Int'l Airport (HKG)
     lat: 22.3080
@@ -184,12 +193,14 @@ tags: [hongkong2026, arrival, tg600, choihung, pingshan, jordanvalley, lokwah, w
 <small>📷 Ref: [Exploringlife](https://commons.wikimedia.org/wiki/File:Choi_Hung_Estate_Badminton_and_Basketball_Court.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · Wikimedia Commons (ย่อขนาด)</small>
 
 - 📷 ตึกสีพาสเทลด้านข้างจากลานจอดรถ · ไม่ต้องมีคน · ลองแนวตั้ง · f/8 · Reala Ace / Provia ให้สีสด
+- 🔗 มุมที่ชอบ (Instagram): [instagram.com/p/Cohik58PVLp](https://www.instagram.com/p/Cohik58PVLp/)
 
 ### 3. ⛰️ 平山 Ping Shan ⭐
 
 - 📷 Digital teleconverter 50/70mm บีบตึก Kowloon Bay ให้ซ้อนแน่น · ต้นไม้ด้านหน้า ตึกด้านหลัง · f/8 · Classic Neg
 - 🎥 Insta360 เดินขึ้นบันไดช่วงท้าย → หมุน 360° บนยอด
-- 🔎 ไม่มีรูปฟรีลิขสิทธิ์ — ดูมุม: [Google Images](https://www.google.com/search?tbm=isch&q=%E5%B9%B3%E5%B1%B1+%E4%B9%9D%E9%BE%8D%E7%81%A3) · [บล็อกเส้นทาง](https://follo3me.com/e-ping-shan/)
+- 🔗 มุมที่ชอบ (Facebook): [โพสต์](https://www.facebook.com/rceexandrahrain/posts/if-youre-looking-for-a-short-hike-with-dramatic-urban-contrast-ping-shan-is-a-hi/1505789904945588/) · [Reel](https://www.facebook.com/reel/2609715209476469/)
+- 🔎 ไม่มีรูปฟรีลิขสิทธิ์ — ดูมุมเพิ่ม: [Google Images](https://www.google.com/search?tbm=isch&q=%E5%B9%B3%E5%B1%B1+%E4%B9%9D%E9%BE%8D%E7%81%A3) · [บล็อกเส้นทาง](https://follo3me.com/e-ping-shan/)
 
 ### 4. 🧺 Jordan Valley Park
 
@@ -202,7 +213,8 @@ tags: [hongkong2026, arrival, tg600, choihung, pingshan, jordanvalley, lokwah, w
 
 - 📷 เส้นโค้ง geometric · ยืนกลางทางเดินให้สมมาตร · มุมต่ำไล่เส้นขึ้น · f/5.6 · Classic Chrome
 - 🎥 Insta360 เดินช้า ๆ ผ่านทางโค้ง
-- 🔎 ไม่มีรูปฟรีลิขสิทธิ์ของมุมลานจอดรถ — ดูมุม: [Google Images](https://www.google.com/search?tbm=isch&q=Lok+Wah+South+Estate+car+park+blue)
+- 🔗 มุมที่ชอบ + วิธีไป (บล็อก): [tiewjourney.com — Lok Wah Estate](https://www.tiewjourney.com/post/lok-wah-estate-hong-kong)
+- 🔎 ไม่มีรูปฟรีลิขสิทธิ์ของมุมลานจอดรถ — ดูมุมเพิ่ม: [Google Images](https://www.google.com/search?tbm=isch&q=Lok+Wah+South+Estate+car+park+blue)
 
 ### 6. 🌿 West Kowloon Art Park — sunset ⭐
 
@@ -211,6 +223,7 @@ tags: [hongkong2026, arrival, tg600, choihung, pingshan, jordanvalley, lokwah, w
 
 - 📷 Silhouette คนริมอ่าว / บนสนามหญ้า · ชดเชยแสง −0.7 ถึง −1 EV ให้ฟ้าเข้ม · หลังตกถ่ายเส้นขอบฟ้าฝั่งเกาะ
 - 🎥 Insta360 timelapse 20–30 นาที ฟ้าส้ม → ไฟตึกเปิด
+- 🔗 มุมที่ชอบ (Instagram Reel): [instagram.com/reels/DfZiOVMzVR7](https://www.instagram.com/reels/DfZiOVMzVR7/)
 
 ### 7. 🌃 M+ Roof Garden — blue hour
 
@@ -218,6 +231,7 @@ tags: [hongkong2026, arrival, tg600, choihung, pingshan, jordanvalley, lokwah, w
 <small>📷 Ref: [Bkemaoe HOMA](https://commons.wikimedia.org/wiki/File:HK_YTM_%E8%A5%BF%E4%B9%9D%E9%BE%8D%E6%96%87%E5%8C%96%E5%8D%80_West_Kowloon_Cultural_District_M%2B_Plus_Museum_%E5%A4%A9%E5%8F%B0%E8%8A%B1%E5%9C%92_roof_garden_July_2022_Px3_01.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · Wikimedia Commons (ย่อขนาด)</small>
 
 - 📷 มุมสูงข้ามอ่าว · IBIS ถือมือ / พิงราว 1/15–1/30 · ISO 800–1600 · Classic Neg
+- 🔗 มุมที่ชอบ (Instagram): [instagram.com/p/DABQ8P3POCV](https://www.instagram.com/p/DABQ8P3POCV/)
 
 ### 8. 🔺 Cultural Centre — โถงสามเหลี่ยม + อุโมงค์ทางลอด
 
@@ -225,6 +239,7 @@ tags: [hongkong2026, arrival, tg600, choihung, pingshan, jordanvalley, lokwah, w
 <small>📷 Ref: [Wing1990hk](https://commons.wikimedia.org/wiki/File:Hong_Kong_Cultural_Centre_Night_View_201009.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) · Wikimedia Commons (ย่อขนาด)</small>
 
 - 📷 เส้นนำสายตาในโถง รอคนเดินเข้าเฟรมเป็นจุดเล็ก ๆ · อุโมงค์ใต้ไฟ
+- 🔗 มุมที่ชอบ (Facebook): [โพสต์ Hong Kong Cultural Centre](https://www.facebook.com/eat.trip.aroundme/posts/%E0%B8%A1%E0%B8%B2%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-hong-kong-cultural-centre-%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%AE%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%99%E0%B8%AE%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%87-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%96%E0%B8%B2/1147722097356317/)
 - 🎥 Insta360 เดินผ่านอุโมงค์
 
 ### 9. 🏙️ K11 Musea + WinterFest
@@ -233,6 +248,7 @@ tags: [hongkong2026, arrival, tg600, choihung, pingshan, jordanvalley, lokwah, w
 <small>📷 Ref: [Wpcpey](https://commons.wikimedia.org/wiki/File:K11_MUSEA_MUSE_EDITION_Atrium_202008.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) · Wikimedia Commons (ย่อขนาด)</small>
 
 - 📷 โถงกลางแหงนขึ้น · ไฟ WinterFest f/2 ให้ bokeh
+- 🔗 มุมที่ชอบ (บทความ): [TrueID Travel — K11 Musea](https://travel.trueid.net/detail/EXnrEm5bxbkX)
 
 ## Outfit
 

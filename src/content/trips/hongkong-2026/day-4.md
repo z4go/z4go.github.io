@@ -34,11 +34,13 @@ timeline:
     cost: "—"
     transit: "🥾 ขึ้นชันช่วงแรก ~30 นาที · สันเขาเลียบ Shek O Peak = วิวทะเลสองฝั่ง · ลงตามป้ายไป **Big Wave Bay** · รวม 2.5–3 ชม. · ไม่มีร่มเงาบนสัน · 🌧️ **ถ้าฝนตกคืนก่อน/เช้านี้ ทางลื่น → สลับวัน**"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2268,114.2398&destination=22.2465,114.2468&travelmode=walking
+    refUrl: https://www.facebook.com/groups/460841417592516/posts/2582280435448593/
   - time: "11:45–12:30"
     stop: 🏖️ Big Wave Bay — พัก
     cost: "HK$30"
     transit: 🏖️ นั่งพักเท้าดูคนเล่นเซิร์ฟ · น้ำ/ของว่างจากแผงริมหาด · รูดซิปเสื้อลง ปล่อยให้แห้งตอนนั่งพัก
     mapUrl: https://www.google.com/maps/search/?api=1&query=22.2465,114.2468
+    refUrl: https://www.instagram.com/reels/DVEFmNNj7L-/
   - time: "12:30–13:30"
     stop: 🍜 On Lee Noodle — Shau Kei Wan
     cost: "HK$45"
@@ -54,11 +56,13 @@ timeline:
     cost: "—"
     transit: "📸 1. Exit C → **สนามบาส/สนามเด็กเล่น** แถว Forbes St ถ่ายลอดช่องรั้วออกไปเห็นทะเล · 2. เดินเลียบ **Belcher Bay Promenade** ริมทะเล · นั่งพักนาน ๆ หลังเดินเขา · ไม่แวะคาเฟ่"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=Kennedy+Town+Station&destination=22.2811,114.1276&travelmode=walking
+    refUrl: https://www.instagram.com/p/DczpQegNZ25/
   - time: "16:30–18:00"
     stop: 🌅 Sai Wan Swimming Shed — sunset
     cost: "—"
     transit: "📸 สะพานไม้ยื่นลงทะเล · พระอาทิตย์ตก ~17:43 ตรงฉากหลัง · คนต่อคิวถ่ายบนสะพาน — มาก่อน 30–45 นาที · บันไดลงชัน ระวังลื่น"
     mapUrl: https://www.google.com/maps/dir/?api=1&origin=22.2851,114.1290&destination=22.2798,114.1175&travelmode=walking
+    refUrl: https://www.instagram.com/p/DXEQ5EQj78y/
   - time: "18:00–19:30"
     stop: 🍽️ Dinner → กลับโรงแรมพัก
     cost: "HK$100"
@@ -130,10 +134,10 @@ tags: [hongkong2026, dragonsback, hiking, bigwavebay, onlee, kennedytown, sunset
 ## Shot list
 
 **📷 Fuji X100VI**
-- **Dragon's Back** — สันเขาคดเคี้ยวไล่ลงทะเล · คนเดินตัวเล็ก ๆ บนสันให้เห็นสเกล
-- **Big Wave Bay** — หาด คลื่น คนเล่นเซิร์ฟ
-- **สนามบาส Kennedy Town** — ถ่ายลอดช่องรั้วเห็นทะเล (มุมดังจาก IG)
-- **Sai Wan Swimming Shed** — สะพานไม้ + พระอาทิตย์ตก · ถ้าคนเยอะ ถ่าย silhouette คนบนสะพานเป็นส่วนหนึ่งของภาพ
+- **Dragon's Back** — สันเขาคดเคี้ยวไล่ลงทะเล · คนเดินตัวเล็ก ๆ บนสันให้เห็นสเกล · [ref (Facebook)](https://www.facebook.com/groups/460841417592516/posts/2582280435448593/)
+- **Big Wave Bay** — หาด คลื่น คนเล่นเซิร์ฟ · [ref (Instagram Reel)](https://www.instagram.com/reels/DVEFmNNj7L-/)
+- **สนามบาส Kennedy Town** — ถ่ายลอดช่องรั้วเห็นทะเล (มุมดังจาก IG) · [ref (Instagram)](https://www.instagram.com/p/DczpQegNZ25/)
+- **Sai Wan Swimming Shed** — สะพานไม้ + พระอาทิตย์ตก · ถ้าคนเยอะ ถ่าย silhouette คนบนสะพานเป็นส่วนหนึ่งของภาพ · [ref (Instagram)](https://www.instagram.com/p/DXEQ5EQj78y/)
 
 **🎥 Insta360**
 - Walk Dragon's Back บนสันเขา — มุม 360 เห็นทะเลสองฝั่งพร้อมกัน (ไฮไลต์วิดีโอของทริป)

@@ -3,7 +3,7 @@ title: Hong Kong Solo
 location: Hong Kong · Kowloon · Hong Kong Island
 startDate: 2026-12-11
 endDate: 2026-12-15
-summary: ฮ่องกงครั้งแรกแบบคนเดียว 5 วัน 4 คืน เน้นถ่ายรูป + วิดีโอ (Fuji X100VI + Insta360) · วิวเมือง ที่สาธารณะ ฟีลท้องถิ่นชิล ๆ ไม่มีวัด/ตลาด/คาเฟ่ · วันแรกขึ้นเนิน 平山 ดูตึกสูง Kowloon Bay แล้วรับพระอาทิตย์ตกที่ West Kowloon + M+ Roof Garden · วันสองฝั่งเกาะ Lan Fong Yuen บันไดเลื่อน Mid-Levels บันไดวน Tai Kwun ซอยเก่า Tai Ping Shan บันได Bauhaus Central Market แล้วขึ้น Peak เดิน Lugard Road ปิดด้วยห่านย่าง Kam's กับ Tamar Park · วันสามเริ่มสายหลังฝนเช้า นั่งรถรางดิงดิงยาว ๆ ถ่าย Monster Building นั่งริมอ่าว Quarry Bay Park บ่ายกลับโรงแรมพัก เย็นริมอ่าว TST ค่ำข้าวหม้อดิน Temple Street กับไฟนีออน Mong Kok · วันสี่เดิน Dragon's Back บ่ายนั่งพักริมทะเล Kennedy Town รอพระอาทิตย์ตกที่ไซวาน แล้วพักเร็ว · วันสุดท้ายกินเช้าหน้าโรงแรมบนถนน Prat Ave แล้วบัส A21 ไปสนามบิน
+summary: ฮ่องกงครั้งแรกแบบคนเดียว 5 วัน 4 คืน เน้นถ่ายรูป + วิดีโอ (Fuji X100VI + Insta360) · วิวเมือง ที่สาธารณะ ฟีลท้องถิ่นชิล ๆ ไม่มีวัด/ตลาด/คาเฟ่ · วันแรกขึ้นเนิน 平山 ดูตึกสูง Kowloon Bay แล้วรับพระอาทิตย์ตกที่ West Kowloon + M+ Roof Garden · วันสองฝั่งเกาะ Lan Fong Yuen บันไดเลื่อน Mid-Levels บันไดวน Tai Kwun ซอยเก่า Tai Ping Shan บันได Bauhaus Central Market แล้วขึ้น Peak เดิน Lugard Road ปิดด้วยห่านย่าง Kam's กับ Tamar Park · วันสามเริ่มสายหลังฝนเช้า นั่งรถรางดิงดิงยาว ๆ ถ่าย Monster Building แวะริมอ่าว Quarry Bay Park บ่ายข้ามไป M+ Roof Garden กับ Art Park ตอนกลางวันจนพระอาทิตย์ตก ค่ำข้าวหม้อดิน Temple Street กับไฟนีออน Mong Kok · วันสี่เดิน Dragon's Back บ่ายนั่งพักริมทะเล Kennedy Town รอพระอาทิตย์ตกที่ไซวาน แล้วพักเร็ว · วันสุดท้ายกินเช้าหน้าโรงแรมบนถนน Prat Ave แล้วบัส A21 ไปสนามบิน
 travellers: 1
 cover: ../../assets/hongkong-2026/day-1/hero.jpg
 coverAlt: Victoria Harbour skyline at sunset from West Kowloon
@@ -44,9 +44,6 @@ preplan:
     - label: Weather check — HKO 9-day forecast
       status: todo
       note: เช็ค 6 ธ.ค. และ 9–10 ธ.ค. · ถ้ามี cold surge / ต่ำกว่า 15°C เอา HEATTECH · Day 2–4 สลับกันได้ (Peak = วันฟ้าใสที่สุด · Dragon's Back = วันไม่มีฝนเมื่อคืน)
-    - label: Packing — outfits
-      status: todo
-      note: เสื้อยืด 4 · เชิ้ตแขนสั้น 2–3 · DRY-EX Half-Zip Polo ขาว + DRY-EX น้ำเงินลาย · ฮู้ด HEATTECH zip ดำ 1 · กางเกงลูกฟูกครีม + Wide น้ำตาลเข้ม + ยีนส์ · Blouson ดำ (กระเป๋าถือ) · ถุงเท้ากีฬา 1 + ธรรมดา 4 · หมวก กันแดด ร่มพับ
 decisions:
   - kind: warn
     label: Symphony of Lights ended on 18 Nov 2026 — Day 1 evening is West Kowloon sunset + M+ Roof Garden instead
