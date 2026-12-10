@@ -122,13 +122,16 @@
   align-items: center;
   gap: 0.4rem;
   border: 2px solid var(--color-ink);
-  border-radius: 999px;
+  /* ~half a one-line pill's height: round on one line, soft corners when wrapped */
+  border-radius: 1rem;
   padding: 0.18rem 0.7rem;
   font-family: var(--font-hand);
   font-size: 1.05rem;
   line-height: 1.2;
   background: var(--color-card);
-  white-space: nowrap;
+  /* Long labels (route, weather) wrap on narrow screens instead of being clipped */
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 /* Highlighter underline for headings */
