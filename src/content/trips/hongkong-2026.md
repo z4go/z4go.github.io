@@ -44,6 +44,30 @@ preplan:
     - label: Weather check — HKO 9-day forecast
       status: todo
       note: เช็ค 6 ธ.ค. และ 9–10 ธ.ค. · ถ้ามี cold surge / ต่ำกว่า 15°C เอา HEATTECH · Day 2–4 สลับกันได้ (Peak = วันฟ้าใสที่สุด · Dragon's Back = วันไม่มีฝนเมื่อคืน)
+    - label: Swap rules — what each day needs
+      status: todo
+      note: "Day 2 (Central + Peak) = ต้องฟ้าใสที่สุด · ได้แค่ เสาร์/อาทิตย์ (จันทร์บันไดวน Tai Kwun ปิด · อาทิตย์ Lan Fong Yuen ปิด → กินร้านอื่น) · Day 3 (รถราง + Monster + West Kowloon + Temple St) = ทนฝนได้ · M+ ปิดวันจันทร์ (Art Park ยังเปิด) · Day 4 (Dragon's Back) = ต้องทางแห้ง ไม่มีฝนเมื่อคืน/เช้านั้น · วันธรรมดาคนน้อย"
+    - label: "Case A — Sat OK (no rain/thunder): keep order"
+      status: todo
+      note: "ส. Day 2 Peak · อา. Day 3 · จ. Day 4 Dragon's Back — แผนปกติ"
+    - label: "Case B — Sat rain/thunder, Sun afternoon clear: swap Day 2 ↔ Day 3"
+      status: todo
+      note: "ส. = แผน Day 3 (ฝนได้ · M+ เสาร์ปิด 18:00 เหมือนกัน) · อา. = แผน Day 2 (มื้อเช้าเปลี่ยนจาก Lan Fong Yuen เป็นร้านชาจานเต็งแถว Central · บันไดวน Tai Kwun เปิด) · จ. Day 4 ตามเดิม"
+    - label: "Case C — Sat + Sun both bad, Mon clearest: Peak on Monday"
+      status: todo
+      note: "จ. = แผน Day 2 แต่ข้ามบันไดวน Tai Kwun (JC Contemporary ปิดจันทร์ — ลาน Prison Yard ยังเข้าได้) · Dragon's Back ย้ายไปวันที่ทางแห้งกว่าระหว่าง ส./อา. ถ้าไม่มี → ข้าม Dragon's Back นั่งรถราง Shau Kei Wan → Kennedy Town ทั้งสายแทน · อีกวัน = แผน Day 3"
+    - label: "Case D — Dragon's Back morning rain"
+      status: todo
+      note: "ฝนหยุดก่อน 08:00 → เดินตามแผน ระวังขั้นหินขาลง · ฝนหยุด ~10:00 → เริ่มเดิน ~11:00 ตัด On Lee · ตกต่อเนื่อง → ข้าม ไปรถราง + Kennedy Town"
+    - label: "Case E — HKO Thunderstorm Warning / Amber–Red rainstorm signal"
+      status: todo
+      note: "ห้ามเดินเขา ห้ามขึ้น Peak · อยู่ในร่ม: K11 Musea · Harbour City · Central Market · Tai Kwun · M+ (ในพิพิธภัณฑ์) · รอสัญญาณยกเลิกแล้วค่อยออก · เช็คที่แอป MyObservatory"
+    - label: "Case F — Day 1 (Fri) rain"
+      status: todo
+      note: "ตัด 平山 (บันไดลื่น) · Jordan Valley + Lok Wah ไปได้ถ้าฝนปรอย · ฝนหนัก → K11 / Harbour City แล้วค่อยริมอ่าวตอนเย็น"
+    - label: "Decision times — check HKO the night before"
+      status: todo
+      note: "คืน ศ. 11 → ตัดสินใจ ส./อา. (Case A/B/C) · คืน ส. 12 → ยืนยันวันอาทิตย์ · คืน อา. 13 → Dragon's Back จันทร์ไปไหม (Case D) · ติดตั้งแอป MyObservatory ไว้ดูเรดาร์ฝน"
 decisions:
   - kind: warn
     label: Symphony of Lights ended on 18 Nov 2026 — Day 1 evening is West Kowloon sunset + M+ Roof Garden instead
@@ -58,7 +82,7 @@ decisions:
     label: Monster Building is a residential estate — no tripods or drones, keep voices down
     day: 3
   - kind: todo
-    label: Keep Day 2 on Saturday (Lan Fong Yuen shut Sun, Tai Kwun JC Contemporary shut Mon) — swap only Day 3/4 if Monday morning rain is forecast
+    label: Day 2–4 swap by weather — see checklist Case A–F (decide the night before with HKO)
     day: 4
   - kind: todo
     label: Check Hing Kee claypot opening hours (IG @hingkeehk)
